@@ -622,7 +622,7 @@
       "productionCommit": "190954f59f56f69ca9b393344a3249aed0162cb1",
       "deploymentId": "e659a2ad-5a4d-45cd-9cb1-05692d01a18a",
       "deploymentStatus": "completed/success",
-      "verifiedAt": "2026-11-30T04:13:15+04:00",
+      "verifiedAt": "2026-11-30T04:12:50+04:00",
       "publicChecks": [
         "article URL and single H1/selfcanonical/Article actual date",
         "loaded approved photo and OG",
