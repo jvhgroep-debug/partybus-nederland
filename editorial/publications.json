@@ -752,8 +752,8 @@
     "type": "Algemeen",
     "language": "nl-NL",
     "searchIntent": "Hoe maakt de organisator vóór de partybusrit een aanwezigheids- en contactplan voor een ontbrekende of vertraagde deelnemer?",
-    "status": "source-written",
-    "published": false,
+    "status": "public-verified",
+    "published": true,
     "title": "Iemand ontbreekt bij vertrek van de partybus: welk plan spreek je af?",
     "url": "https://www.partybusnederland.nl/kennisbank/partybus-deelnemer-ontbreekt-bij-vertrek/",
     "photoSource": "/images/partners/prestige-coach-service/prestige-coach-service-hero.webp",
@@ -779,6 +779,19 @@
       "previousRun": "5d900517-6058-8330-97b1-15e5717dd262 completed",
       "ownRun": "6e892e8b-494c-8322-857a-872b615806d9",
       "sharedLockClaimed": false
-    }
+    },
+    "contentCommit": "f4f0dfa69193051b4b81457b7aa2bfafa351edbb",
+    "productionCommit": "190954f59f56f69ca9b393344a3249aed0162cb1",
+    "deploymentId": "e659a2ad-5a4d-45cd-9cb1-05692d01a18a",
+    "deploymentStatus": "completed/success",
+    "verifiedAt": "2026-11-30T04:13:15+04:00",
+    "publicChecks": [
+      "article URL and single H1/selfcanonical/Article actual date",
+      "loaded approved photo and OG",
+      "knowledge hub and homepage context",
+      "robots.txt -> actual sitemap.xml contains URL",
+      "WhatsApp dialog opened, phone 31684002350 and article source confirmed; nothing sent"
+    ],
+    "checks": "npm ci/build 606 pages; SEO; 0 missing internal links/assets; partner WhatsApp and quote tests; 602 existing page titles/H1/canonicals preserved; cancelled slots preserved"
   }
 ]
