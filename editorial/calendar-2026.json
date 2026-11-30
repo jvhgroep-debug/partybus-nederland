@@ -611,10 +611,13 @@
       "scheduledAt": "2026-11-30T04:00:00+04:00",
       "timezone": "Asia/Dubai",
       "type": "Algemeen",
-      "status": "planned",
+      "status": "source-written",
       "published": false,
       "previousType": "Prestige Coach Service / Noord-Brabant",
-      "scheduleActive": true
+      "scheduleActive": true,
+      "title": "Iemand ontbreekt bij vertrek van de partybus: welk plan spreek je af?",
+      "datePublished": "2026-11-30T04:04:59.943755+04:00",
+      "url": "https://www.partybusnederland.nl/kennisbank/partybus-deelnemer-ontbreekt-bij-vertrek/"
     },
     {
       "slotId": "www.partybusnederland.nl|2026-12-01|1",
