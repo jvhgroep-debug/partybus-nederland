@@ -1,3 +1,4 @@
+import { aanwezigheid } from './articles/aanwezigheid';
 import { evenementAfgelast } from './articles/evenementAfgelast';
 import { toiletPauze } from './articles/toiletPauze';
 import { maaltijdstop } from './articles/maaltijdstop';
@@ -32,6 +33,7 @@ import { samenwerkingTourgoZuidHolland } from './articles/samenwerkingTourgoZuid
 
 /** Registry for Star Local pSEO Suite — kennisbank master articles. */
 export const kennisbankArticles: readonly KennisbankArticle[] = [
+  aanwezigheid,
   evenementAfgelast,
   toiletPauze,
   maaltijdstop,
