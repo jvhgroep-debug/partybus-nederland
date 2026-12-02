@@ -803,8 +803,8 @@
     "type": "Prestige Coach Service / Noord-Brabant",
     "language": "nl-NL",
     "searchIntent": "Welke logo- en campagnegegevens bereid ik voor voordat Prestige Coach Service een ontwerp voor branding op een aangeboden VIP-bus beoordeelt?",
-    "status": "source-written",
-    "published": false,
+    "status": "public-verified",
+    "published": true,
     "title": "Een bedrijfslogo op de bus: wat lever je aan voor het ontwerpvoorstel?",
     "url": "https://www.partybusnederland.nl/kennisbank/bedrijfslogo-vip-bus-ontwerpvoorstel-voorbereiden/",
     "photoSource": "/images/partners/prestige-coach-service/prestige-coach-service-hero.webp",
@@ -829,6 +829,29 @@
       "previousRun": "3fc52eee-68c4-8326-bf9c-49a0bd0a2d49 completed",
       "ownRun": "352d2930-46c4-8326-a161-5a2783cc47ea",
       "sharedLockClaimed": false
+    },
+    "contentCommit": "893eea04087bf09c0b801416319f65ecb5a5fc98",
+    "productionCommit": "01439f6f4f8c8d432dd52d436199b30d0058c28e",
+    "previewDeploymentId": "ce03dfa6-f167-45fa-8b33-b440f8094cf7",
+    "deploymentId": "e4fecca7-a829-4446-97a1-781d585fb5ed",
+    "deploymentStatus": "completed/success",
+    "publicVerifiedAt": "2026-12-02T04:06:16+04:00",
+    "pullRequest": 55,
+    "verification": {
+      "article": "https://www.partybusnederland.nl/kennisbank/bedrijfslogo-vip-bus-ontwerpvoorstel-voorbereiden/",
+      "photo": "https://www.partybusnederland.nl/images/partners/prestige-coach-service/prestige-coach-service-hero.webp",
+      "overview": "https://www.partybusnederland.nl/kennisbank/",
+      "context": "https://www.partybusnederland.nl/provincies/noord-brabant/",
+      "sitemap": "https://www.partybusnederland.nl/sitemap.xml",
+      "checks": [
+        "Actual article: oneH1,selfcanonical,unique title/meta,Article actualdate and OG",
+        "Both approved photo occurrences loaded1920x1280,no caption",
+        "Knowledgehub,Brabant context and actual sitemap contain article URL",
+        "Existing Prestige questions opened/closed:31629041798,Noord-Brabant,source and correct quote query; nothing sent",
+        "npmci/build607pages,SEO,internal links/assets,four-partner WhatsApp/completequote mocked tests pass",
+        "606existing title/H1/canonicals and15cancelled positions retained",
+        "Legacy broad audit findings outside new article remain documented; no unrelated scope change"
+      ]
     }
   }
 ]

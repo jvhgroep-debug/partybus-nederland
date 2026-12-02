@@ -652,13 +652,17 @@
       "scheduledAt": "2026-12-02T04:00:00+04:00",
       "timezone": "Asia/Dubai",
       "type": "Prestige Coach Service / Noord-Brabant",
-      "status": "source-written",
-      "published": false,
+      "status": "public-verified",
+      "published": true,
       "previousType": "Party Bussen Westland / Utrecht en Amsterdam afwisselend",
       "scheduleActive": true,
       "title": "Een bedrijfslogo op de bus: wat lever je aan voor het ontwerpvoorstel?",
       "url": "https://www.partybusnederland.nl/kennisbank/bedrijfslogo-vip-bus-ontwerpvoorstel-voorbereiden/",
-      "datePublished": "2026-12-02T04:01:15.292015+04:00"
+      "datePublished": "2026-12-02T04:01:15.292015+04:00",
+      "publicVerifiedAt": "2026-12-02T04:06:16+04:00",
+      "contentCommit": "893eea04087bf09c0b801416319f65ecb5a5fc98",
+      "productionCommit": "01439f6f4f8c8d432dd52d436199b30d0058c28e",
+      "deploymentId": "e4fecca7-a829-4446-97a1-781d585fb5ed"
     },
     {
       "slotId": "www.partybusnederland.nl|2026-12-03|1",
