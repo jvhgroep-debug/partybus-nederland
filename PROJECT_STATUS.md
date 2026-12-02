@@ -666,3 +666,12 @@ Voorstel #14 gemerged als `488626c2312991ad485ff301d217a7b02ae41962`. Cloudflare
 Opdracht Johan: SchoonVakmannen-partner TC toevoegen aan dezelfde teller. Aparte allowlisted cross-origin ontvangstfunctie voor de bestaande D1-tabel, met partner-ID tc-specialistische-reiniging en de bestaande 180 partnerpagina’s. Geen migratie of wijziging aan bestaande partybusontvangstcode. Dashboard krijgt partner en Limburg-filters en opent TC-bronpagina’s op schoonvakmannen.nl. Algemene partnerpagina’s zijn herkenbaar als Noord-Brabant en Limburg; geen verzonnen provincie toegewezen. Geen naam, klusomschrijving of antwoorden opgeslagen.
 
 Build 578 pagina’s, SEO/link/assetcontroles en bestaande vier-partnertests geslaagd. Nieuwe ontvangstfunctie gebundeld en gemockt gecontroleerd op Brabant/Limburg, onbekende oorsprong/pagina, preflight en opslag. Geen live meetrecords of berichten aangemaakt. Publicatie nog afzonderlijk bevestigen.
+
+
+##2December2026 — originalslot Prestige source-written
+
+Een bedrijfslogo op de bus: wat lever je aan voor het ontwerpvoorstel?
+https://www.partybusnederland.nl/kennisbank/bedrijfslogo-vip-bus-ontwerpvoorstel-voorbereiden/
+Original04:00 retained; actual 2026-12-02T04:01:15.292015+04:00. New professional-branding brief/file-version/proof-approval question; full self-decoration guide is about carried materials/attachments. Official Limobus primary source freshly confirms VIP-bus wrapping, no invented format/placement/leadtime/price/result. Existing approved partnerphoto visually inspected, no client-branding claim or caption. Freshmain55fa657, noAGENTS in tree, noopenPR/Actions, previousCFproduction e659a2ad completed/success; ownrun352d2930 distinguished from completed03run.15cancelled retained; nofuturearticle. Source-written/publishedfalse pending preview/production/real-domain QA.
+
+Checks: npmci/build607pages, SEOaudit, full internal-link/asset parser, partnerWhatsApp and completequote mocked tests passed;606existing titles/H1/canonicals and15cancelled slots retained. Legacy audit-knowledge-hub flags pre-existing missing alt/adminmetadata and treats assets as slash-appended pageURLs; no newarticle issue, assets independently verified. No unrelated corrective changes included. Approved photo and no caption verified.
