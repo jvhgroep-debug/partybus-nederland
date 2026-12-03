@@ -8,6 +8,7 @@ interface Props {
 	sourcePage?: string;
 	compact?: boolean;
 	defaultCity?: string;
+	festival?: string;
 	/** Only set on an explicit allowlisted partner form. Never default this globally. */
 	partnerId?: string;
 	partnerCity?: string;
@@ -19,6 +20,7 @@ const {
 	sourcePage = '/',
 	compact = false,
 	defaultCity,
+	festival,
 	partnerId,
 	partnerCity,
 	submitLabel = 'Gratis offertes aanvragen',
@@ -44,7 +46,7 @@ const configuredPartnerCity = configuredPartnerId ? (partnerCity ?? defaultCity 
 			<input type="text" name="website" tabindex="-1" autocomplete="off" />
 		</label>
 
-		<QuoteRequestFields defaultCity={defaultCity} messagePlaceholder={messagePlaceholder} partnerName={quotePartnerNames[configuredPartnerId] || 'Partybus Nederland'} />
+		<QuoteRequestFields defaultCity={defaultCity} festival={festival} messagePlaceholder={messagePlaceholder} partnerName={quotePartnerNames[configuredPartnerId] || 'Partybus Nederland'} />
 
 		<p class="quote-form__note">* Verplicht. We sturen een bevestiging naar je e-mailadres.</p>
 

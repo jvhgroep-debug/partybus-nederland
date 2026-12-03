@@ -11,6 +11,7 @@ import { provincePaths } from '../data/provinces/registry';
 import { tilburgClusterStedenPaths } from '../data/tilburg/clusterPagesSteden';
 
 import { festivals } from '../data/festivals/registry';
+import { tomorrowlandPath } from '../data/festivals/tomorrowland';
 
 import { zuidHollandFestivals } from '../data/festivals/zuidHolland';
 
@@ -40,6 +41,7 @@ export const GET: APIRoute = () => {
 		'/gidsen/',
 		'/provincies/',
 		'/festivals/',
+		tomorrowlandPath,
 		'/provincies/zeeland/festivals/',
 		...zeelandFestivals.map(festival => festival.path),
 		'/steden/partybus-huren-amsterdam/festivals/',

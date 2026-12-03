@@ -1,3 +1,9 @@
+# 3 december 2026 — Tomorrowland 2027 in Boom
+
+- Nieuwe festivalpagina op `/festivals/tomorrowland/`. De organisator bevestigt 16–18 en 23–25 juli 2027 in De Schorre, Boom. De Brabantse kalender is bijgewerkt en de festivalhub, Rotterdam-route en beide sitemaps verwijzen naar de pagina.
+- De pagina gebruikt een bestaande Prestige Coach Service-foto, de bestaande regionale partnerroute, het offerteformulier en WhatsApp-links met de gekozen weekenddata.
+- Branch `feat/tomorrowland-2027`. Build (608 pagina’s), SEO-audit, interne links en assets, partnerformulieren, WhatsApp-berichten en SEO-gegevens van de nieuwe route gecontroleerd. Er zijn geen aanvragen verstuurd.
+
 # 30 november 2026 — vertrekcontactplan public-verified
 
 {

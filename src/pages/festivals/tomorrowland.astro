@@ -1,0 +1,167 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PartnerImage from '../../components/shared/PartnerImage.astro';
+import Button from '../../components/buttons/Button.astro';
+import QuoteForm from '../../components/forms/QuoteForm.astro';
+import GuideFaqList from '../../components/guides/GuideFaqList.astro';
+import { tomorrowlandPath, tomorrowlandOfficial, tomorrowlandTravel, tomorrowlandWeekends } from '../../data/festivals/tomorrowland';
+import { prestigeCoachService, prestigeCoachServiceCityMedia } from '../../data/partners/prestigeCoachService';
+import { noordBrabantFooter } from '../../data/settings/regionalFooters';
+import { buildNoordBrabantWhatsappTrackingContext } from '../../lib/partnerWhatsappTracking';
+import { buildBreadcrumbSchema, buildFaqPageSchema, buildWebPageSchema } from '../../lib/guides/schema';
+
+const title = 'Partybus naar Tomorrowland 2027 in Boom | Partybus Nederland';
+const description = 'Met een partybus naar Tomorrowland in Boom op 16–18 of 23–25 juli 2027? Vraag groepsvervoer vanuit Brabant naar De Schorre aan bij Prestige Coach Service.';
+const origin = 'https://www.partybusnederland.nl';
+const canonical = origin + tomorrowlandPath;
+const hero = prestigeCoachServiceCityMedia.desktopHeroes[1];
+const quoteHref = tomorrowlandPath + '#offerte';
+const phone = prestigeCoachService.publicProfile.whatsapp.phone;
+const departureCities = [
+	{ name: 'Breda', path: '/steden/partybus-huren-breda/' },
+	{ name: 'Tilburg', path: '/steden/partybus-huren-tilburg/' },
+	{ name: 'Eindhoven', path: '/steden/partybus-huren-eindhoven/' },
+	{ name: 'Den Bosch', path: '/steden/partybus-huren-den-bosch/' },
+];
+
+function whatsappHref(weekend = 'Nog te kiezen') {
+	const message = [
+		'Hallo Prestige Coach Service,',
+		'Via PartybusNederland.nl vraag ik graag een offerte voor vervoer naar Tomorrowland 2027 in Boom aan.',
+		'',
+		'Vertrekplaats / regio: Noord-Brabant',
+		'Vertrekplaats en opstapadres:',
+		'Gewenste vertrekdatum en tijd:',
+		'Aantal personen:',
+		'Heenrit, terugrit of retour:',
+		'Gewenste ophaaldatum en ophaaltijd:',
+		'Bestemming terugrit, bagage en eventuele tussenstops:',
+		'',
+		'Kunt u de beschikbaarheid, het voertuig, het toegestane buspunt en de totaalprijs bevestigen?',
+		'',
+		'Festival waarvoor ik vervoer wil boeken: Tomorrowland 2027, De Schorre, Boom',
+		`Festivalweekend: ${weekend}`,
+	].join('\n');
+	return `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+}
+
+const faqs = [
+	{ question: 'Wanneer is Tomorrowland in Boom in 2027?', answer: 'Weekend 1 is van vrijdag 16 tot en met zondag 18 juli 2027. Weekend 2 is van vrijdag 23 tot en met zondag 25 juli 2027. Beide weekenden vinden plaats in recreatiegebied De Schorre in Boom, België.' },
+	{ question: 'Wat kost een partybus naar Tomorrowland?', answer: 'De prijs hangt af van het opstapadres, het aantal reizigers, de datum, de gewenste tijden, extra stops en het type voertuig. Geef voor een retourrit ook aan of de chauffeur tussendoor moet wachten. Prestige Coach Service bevestigt de totaalprijs in de offerte.' },
+	{ question: 'Kan de bus ons de volgende ochtend ophalen?', answer: 'Je kunt een terugrit na middernacht of op een andere dag aanvragen. Geef de kalenderdatum en de tijd apart door. Bijvoorbeeld zaterdag 17 juli om 01.00 uur voor een rit na de vrijdagavond in weekend 1.' },
+	{ question: 'Waar zet de bus ons af en waar worden we opgehaald?', answer: 'De organisator deelt de gedetailleerde reisinformatie dichter bij het festival. Laat de vervoerder het toegestane afzetpunt en de ophaalplek bevestigen en deel daarna de locatiepin met je groep.' },
+	{ question: 'Krijgen we festivaltickets bij de busrit?', answer: 'De offerte geldt voor vervoer. Festivaltickets en een eventueel DreamVille-verblijf regel je afzonderlijk via de officiële festivalorganisatie.' },
+];
+
+const schema = [
+	buildWebPageSchema({ name: title, description, url: canonical }),
+	buildBreadcrumbSchema([
+		{ label: 'Home', href: '/' },
+		{ label: 'Festivals', href: '/festivals/' },
+		{ label: 'Tomorrowland', href: tomorrowlandPath },
+	]),
+	buildFaqPageSchema(faqs),
+];
+---
+<BaseLayout title={title} titleExact description={description} canonical={canonical}
+	ogImage={origin + hero.src} preloadImage={hero.src} jsonLd={schema} pageQuoteHref={quoteHref}
+	pageWhatsapp={{ href: whatsappHref(), label: 'WhatsApp Prestige Coach Service' }}
+	regionalFooter={noordBrabantFooter}
+	partnerWhatsappTracking={buildNoordBrabantWhatsappTrackingContext({
+		municipalitySlug: null, municipalityName: 'Noord-Brabant', pagePath: tomorrowlandPath, pageType: 'province',
+	})}>
+	<header class="boom-hero">
+		<PartnerImage class="boom-photo" {...hero} sizes="100vw" loading="eager" fetchpriority="high" />
+		<div class="section__inner boom-hero-copy">
+			<nav aria-label="Broodkruimelnavigatie"><a href="/festivals/">Festivalvervoer</a> / <span aria-current="page">Tomorrowland</span></nav>
+			<p class="eyebrow">De Schorre · Boom, België</p>
+			<h1>Met de partybus naar Tomorrowland 2027</h1>
+			<p class="lead">Vertrek samen vanuit Noord-Brabant en regel jullie heenrit en terugreis met Prestige Coach Service. Kies je festivalweekend en vraag een offerte voor je groep aan.</p>
+			<Button href={quoteHref} size="lg">Vraag een ritofferte aan</Button>
+		</div>
+	</header>
+
+	<div class="section__inner boom-content">
+		<section aria-labelledby="weekends">
+			<h2 id="weekends">Kies jullie festivalweekend</h2>
+			<div class="weekends">
+				{tomorrowlandWeekends.map(weekend => (
+					<div class="weekend">
+						<h3>{weekend.label}</h3>
+						<p><time datetime={weekend.start}>{weekend.firstDay}</time>–<time datetime={weekend.end}>{weekend.lastDay}</time></p>
+						<Button href={whatsappHref(`${weekend.label} (${weekend.firstDay}–${weekend.lastDay})`)}
+							target="_blank" rel="noopener noreferrer" partnerWhatsappButtonType="cta">
+							Vraag {weekend.label.toLowerCase()} aan via WhatsApp
+						</Button>
+					</div>
+				))}
+			</div>
+			<p class="source-note">Beide weekenden zijn bevestigd door <a href={tomorrowlandOfficial}>Tomorrowland Belgium</a>.</p>
+		</section>
+
+		<section class="planning" aria-labelledby="planning">
+			<div>
+				<h2 id="planning">Van jullie opstapplaats naar Boom</h2>
+				<p>Vertrek bijvoorbeeld vanuit {departureCities.map((city, index) => <><a href={city.path}>{city.name}</a>{index < departureCities.length - 2 ? ', ' : index === departureCities.length - 2 ? ' of ' : ''}</>)}. Geef bij een groep uit verschillende steden één voorkeursadres en eventuele extra opstapplaatsen door. Vraag vanuit Rotterdam naar de mogelijkheden voor <a href="/partybus-rotterdam-tomorrowland/">de route Rotterdam–Tomorrowland</a>.</p>
+				<p>De Schorre ligt in Boom tussen Antwerpen en Brussel. Houd bij jullie aankomst rekening met de wandeling van de afzetzone naar de ingang. De organisator publiceert <a href={tomorrowlandTravel}>de precieze reisinformatie</a> dichter bij het festival. Spreek het definitieve buspunt af met de vervoerder.</p>
+			</div>
+			<aside aria-labelledby="return-heading">
+				<h3 id="return-heading">De terugrit regelen</h3>
+				<p><strong>Dagbezoek:</strong> geef aan of je na de laatste set vertrekt. Zet bij vertrek na middernacht de nieuwe kalenderdatum in je aanvraag.</p>
+				<p><strong>Weekend met DreamVille:</strong> geef de breng- en ophaaldag apart door. Vermeld hoeveel tenten en tassen er mee moeten.</p>
+				<p>Deel vóór vertrek de locatiepin en verzameltijd met iedereen in de groep.</p>
+			</aside>
+		</section>
+
+		<section class="request" id="offerte" aria-labelledby="offerte-title">
+			<div>
+				<p class="eyebrow">Prestige Coach Service</p>
+				<h2 id="offerte-title">Vraag een offerte voor jullie rit aan</h2>
+				<p>Geef het weekend, de groepsgrootte en het vertrekadres door. Prestige bevestigt of de rit mogelijk is, welk voertuig past en wat de totaalprijs is. Tickets voor Tomorrowland regel je apart bij de organisator.</p>
+			</div>
+			<QuoteForm sourcePage={tomorrowlandPath} partnerId={prestigeCoachService.id} festival="Tomorrowland 2027 · Boom (België)"
+				submitLabel="Vraag mijn Tomorrowland-offerte aan"
+				messagePlaceholder="Vermeld jullie weekend, eventuele tussenstops, bagage en overige wensen." />
+		</section>
+	</div>
+	<GuideFaqList title="Veelgestelde vragen over de partybus naar Tomorrowland" items={faqs} />
+</BaseLayout>
+
+<style>
+	.boom-hero {
+		position: relative;
+		isolation: isolate;
+		background: #171416;
+		color: #fff;
+		padding-block: calc(var(--header-height) + clamp(2rem, 6vw, 5rem)) clamp(3rem, 8vw, 7rem);
+	}
+	.boom-photo, .boom-hero::after { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -2; }
+	.boom-photo { object-fit: cover; object-position: 65% center; }
+	.boom-hero::after {
+		content: '';
+		z-index: -1;
+		background: linear-gradient(90deg, #100f12f5 5%, #100f12d9 46%, #100f1252 100%);
+	}
+	.boom-hero nav { margin-bottom: 2.5rem; }
+	.eyebrow { margin-bottom: .55rem; font-weight: 700; }
+	.boom-hero .eyebrow { color: #f9dfa0; }
+	h1 { max-width: 17ch; margin-block: 0 1rem; font-size: clamp(2.55rem, 6vw, 5.45rem); line-height: 1.04; }
+	.lead { max-width: 54ch; margin-bottom: 1.8rem; }
+	.boom-content { padding-block: clamp(2.5rem, 6vw, 4.5rem); display: grid; gap: clamp(2.5rem, 6vw, 4.5rem); }
+	.boom-content h2 { margin-top: 0; font-size: clamp(1.65rem, 3.3vw, 2.7rem); line-height: 1.15; }
+	.weekends, .planning { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+	.weekend, .planning aside, .request { border: 1px solid #dfd4b8; border-radius: 1rem; padding: clamp(1.1rem, 3vw, 2rem); }
+	.weekend { background: #faf4e6; }
+	h3 { margin-block: 0 .45rem; }
+	.weekend p { margin-block: 0 1rem; font-size: clamp(1.3rem, 2.5vw, 1.8rem); font-weight: 700; }
+	.planning { gap: clamp(1.4rem, 4vw, 3.75rem); align-items: start; }
+	.planning aside { background: #f6f5f2; }
+	.planning aside p:last-child { margin-bottom: 0; }
+	.boom-content p a, .boom-hero nav a { text-decoration: underline; text-underline-offset: .2em; }
+	.source-note { margin-top: .7rem; }
+	.request { max-width: 59rem; width: 100%; margin-inline: auto; background: #fff; scroll-margin-top: calc(var(--header-height) + 1rem); }
+	@media (max-width: 700px) {
+		.weekends, .planning { grid-template-columns: minmax(0, 1fr); }
+		.boom-hero::after { background: #100f12ba; }
+	}
+</style>

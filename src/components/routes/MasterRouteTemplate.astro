@@ -1,4 +1,5 @@
 ---
+import { tomorrowlandPath } from '../../data/festivals/tomorrowland';
 import type { RoutePageData } from '../../data/routes/types';
 import CityBreadcrumbs from '../cities/CityBreadcrumbs.astro';
 import CityIntro from '../cities/CityIntro.astro';
@@ -50,7 +51,7 @@ const { route } = Astro.props;
 		image={route.intro.image}
 		imageAlt={route.intro.imageAlt}
 	>
-		{route.slug === 'rotterdam-tomorrowland' && <p>Bekijk daarnaast onze tips voor <a href="/gidsen/festival-vervoer/">festivalvervoer naar Nederland en België</a>, met aandacht voor opstapplaatsen en de terugreis.</p>}
+		{route.slug === 'rotterdam-tomorrowland' && <p>Bekijk de <a href={tomorrowlandPath}>festivaldata van Tomorrowland 2027 en de praktische informatie over vervoer naar Boom</a>.</p>}
 	</CityIntro>
 
 	<InfoGuide
