@@ -5,33 +5,22 @@ import Button from '../../components/buttons/Button.astro';
 import QuoteForm from '../../components/forms/QuoteForm.astro';
 import GuideFaqList from '../../components/guides/GuideFaqList.astro';
 import { tomorrowlandPath, tomorrowlandOfficial, tomorrowlandTravel, tomorrowlandWeekends } from '../../data/festivals/tomorrowland';
-import { prestigeCoachService } from '../../data/partners/prestigeCoachService';
-import { noordBrabantFooter } from '../../data/settings/regionalFooters';
-import { buildNoordBrabantWhatsappTrackingContext } from '../../lib/partnerWhatsappTracking';
+import { whatsapp } from '../../data/settings/whatsapp';
 import { buildBreadcrumbSchema, buildFaqPageSchema, buildWebPageSchema } from '../../lib/guides/schema';
 
 const title = 'Partybus naar Tomorrowland 2027 in Boom | Partybus Nederland';
-const description = 'Met een partybus naar Tomorrowland in Boom op 16–18 of 23–25 juli 2027? Vraag groepsvervoer vanuit Brabant naar De Schorre aan bij Prestige Coach Service.';
+const description = 'Huur een partybus vanuit Nederland naar Tomorrowland in Boom op 16–18 of 23–25 juli 2027. Vraag je heenrit, terugrit of retour aan bij Partybus Nederland.';
 const origin = 'https://www.partybusnederland.nl';
 const canonical = origin + tomorrowlandPath;
 const festivalPhoto = '/images/festivals/tomorrowland-2026-boom-1280.webp';
 const festivalPhotoMobile = '/images/festivals/tomorrowland-2026-boom-640.webp';
 const festivalPhotoSource = 'https://commons.wikimedia.org/wiki/File:Tomorrowland_2026_Mainstage_Night_Show_Boom_Belgium.jpg';
 const quoteHref = tomorrowlandPath + '#offerte';
-const phone = prestigeCoachService.publicProfile.whatsapp.phone;
-const departureCities = [
-	{ name: 'Breda', path: '/steden/partybus-huren-breda/' },
-	{ name: 'Tilburg', path: '/steden/partybus-huren-tilburg/' },
-	{ name: 'Eindhoven', path: '/steden/partybus-huren-eindhoven/' },
-	{ name: 'Den Bosch', path: '/steden/partybus-huren-den-bosch/' },
-];
-
 function whatsappHref(weekend = 'Nog te kiezen') {
 	const message = [
-		'Hallo Prestige Coach Service,',
+		'Hallo Partybus Nederland,',
 		'Via PartybusNederland.nl vraag ik graag een offerte voor vervoer naar Tomorrowland 2027 in Boom aan.',
 		'',
-		'Vertrekplaats / regio: Noord-Brabant',
 		'Vertrekplaats en opstapadres:',
 		'Gewenste vertrekdatum en tijd:',
 		'Aantal personen:',
@@ -44,12 +33,12 @@ function whatsappHref(weekend = 'Nog te kiezen') {
 		'Festival waarvoor ik vervoer wil boeken: Tomorrowland 2027, De Schorre, Boom',
 		`Festivalweekend: ${weekend}`,
 	].join('\n');
-	return `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+	return `https://wa.me/${whatsapp.phone}?text=${encodeURIComponent(message)}`;
 }
 
 const faqs = [
 	{ question: 'Wanneer is Tomorrowland in Boom in 2027?', answer: 'Weekend 1 is van vrijdag 16 tot en met zondag 18 juli 2027. Weekend 2 is van vrijdag 23 tot en met zondag 25 juli 2027. Beide weekenden vinden plaats in recreatiegebied De Schorre in Boom, België.' },
-	{ question: 'Wat kost een partybus naar Tomorrowland?', answer: 'De prijs hangt af van het opstapadres, het aantal reizigers, de datum, de gewenste tijden, extra stops en het type voertuig. Geef voor een retourrit ook aan of de chauffeur tussendoor moet wachten. Prestige Coach Service bevestigt de totaalprijs in de offerte.' },
+	{ question: 'Wat kost een partybus naar Tomorrowland?', answer: 'De prijs hangt af van het opstapadres, het aantal reizigers, de datum, de gewenste tijden, extra stops en het type voertuig. Geef voor een retourrit ook aan of de chauffeur tussendoor moet wachten. De vervoerder bevestigt de totaalprijs in de offerte.' },
 	{ question: 'Kan de bus ons de volgende ochtend ophalen?', answer: 'Je kunt een terugrit na middernacht of op een andere dag aanvragen. Geef de kalenderdatum en de tijd apart door. Bijvoorbeeld zaterdag 17 juli om 01.00 uur voor een rit na de vrijdagavond in weekend 1.' },
 	{ question: 'Waar zet de bus ons af en waar worden we opgehaald?', answer: 'De organisator deelt de gedetailleerde reisinformatie dichter bij het festival. Laat de vervoerder het toegestane afzetpunt en de ophaalplek bevestigen en deel daarna de locatiepin met je groep.' },
 	{ question: 'Krijgen we festivaltickets bij de busrit?', answer: 'De offerte geldt voor vervoer. Festivaltickets en een eventueel DreamVille-verblijf regel je afzonderlijk via de officiële festivalorganisatie.' },
@@ -67,18 +56,14 @@ const schema = [
 ---
 <BaseLayout title={title} titleExact description={description} canonical={canonical}
 	ogImage={origin + festivalPhoto} jsonLd={schema} pageQuoteHref={quoteHref}
-	pageWhatsapp={{ href: whatsappHref(), label: 'WhatsApp Prestige Coach Service' }}
-	regionalFooter={noordBrabantFooter}
-	partnerWhatsappTracking={buildNoordBrabantWhatsappTrackingContext({
-		municipalitySlug: null, municipalityName: 'Noord-Brabant', pagePath: tomorrowlandPath, pageType: 'province',
-	})}>
+	pageWhatsapp={{ href: whatsappHref(), label: 'WhatsApp Partybus Nederland' }}>
 	<header class="boom-hero">
 		<div class="section__inner boom-intro">
 			<div class="boom-hero-copy">
 				<nav aria-label="Broodkruimelnavigatie"><a href="/festivals/">Festivalvervoer</a> / <span aria-current="page">Tomorrowland</span></nav>
 				<p class="eyebrow">De Schorre · Boom, België</p>
 				<h1>Met de partybus naar <span>Tomorrowland 2027</span></h1>
-				<p class="lead">Samen naar Boom en samen weer naar huis. Vraag bij Prestige Coach Service een heenrit, terugrit of retour aan vanuit Noord-Brabant.</p>
+				<p class="lead">Huur via Partybus Nederland een partybus naar Tomorrowland. Geef je vertrekplaats in Nederland door en vraag een heenrit, terugrit of retour naar Boom aan.</p>
 				<div class="hero-actions">
 					<Button href={quoteHref} size="lg">Vraag een ritofferte aan</Button>
 					<a class="weekend-link" href="#weekends">Bekijk de festivalweekenden</a>
@@ -103,7 +88,7 @@ const schema = [
 						<h3>{weekend.label}</h3>
 						<p><time datetime={weekend.start}>{weekend.firstDay}</time>–<time datetime={weekend.end}>{weekend.lastDay}</time></p>
 						<Button href={whatsappHref(`${weekend.label} (${weekend.firstDay}–${weekend.lastDay})`)}
-							target="_blank" rel="noopener noreferrer" partnerWhatsappButtonType="cta">
+							target="_blank" rel="noopener noreferrer">
 							Vraag {weekend.label.toLowerCase()} aan via WhatsApp
 						</Button>
 					</div>
@@ -115,7 +100,7 @@ const schema = [
 		<section class="planning" aria-labelledby="planning">
 			<div>
 				<h2 id="planning">Van jullie opstapplaats naar Boom</h2>
-				<p>Vertrek bijvoorbeeld vanuit {departureCities.map((city, index) => <><a href={city.path}>{city.name}</a>{index < departureCities.length - 2 ? ', ' : index === departureCities.length - 2 ? ' of ' : ''}</>)}. Geef bij een groep uit verschillende steden één voorkeursadres en eventuele extra opstapplaatsen door. Vraag vanuit Rotterdam naar de mogelijkheden voor <a href="/partybus-rotterdam-tomorrowland/">de route Rotterdam–Tomorrowland</a>.</p>
+				<p>Vertrek bijvoorbeeld vanuit Amsterdam, Rotterdam, Utrecht, Breda of een andere plaats in Nederland. Geef één voorkeursadres en eventuele extra opstapplaatsen door. Bekijk ook onze <a href="/steden/">vertrekplaatsen in Nederland</a>.</p>
 				<p>De Schorre ligt in Boom tussen Antwerpen en Brussel. Houd bij jullie aankomst rekening met de wandeling van de afzetzone naar de ingang. De organisator publiceert <a href={tomorrowlandTravel}>de precieze reisinformatie</a> dichter bij het festival. Spreek het definitieve buspunt af met de vervoerder.</p>
 			</div>
 			<figure class="boom-bus-photo">
@@ -137,11 +122,11 @@ const schema = [
 
 		<section class="request" id="offerte" aria-labelledby="offerte-title">
 			<div>
-				<p class="eyebrow">Prestige Coach Service</p>
+				<p class="eyebrow">Partybus Nederland</p>
 				<h2 id="offerte-title">Vraag een offerte voor jullie rit aan</h2>
-				<p>Geef het weekend, de groepsgrootte en het vertrekadres door. Prestige bevestigt of de rit mogelijk is, welk voertuig past en wat de totaalprijs is. Tickets voor Tomorrowland regel je apart bij de organisator.</p>
+				<p>Geef het weekend, de groepsgrootte en het vertrekadres door. Je aanvraag komt binnen bij Partybus Nederland. De vervoerder bevestigt de beschikbaarheid, het voertuig en de totaalprijs. Tickets voor Tomorrowland regel je apart bij de organisator.</p>
 			</div>
-			<QuoteForm sourcePage={tomorrowlandPath} partnerId={prestigeCoachService.id} festival="Tomorrowland 2027 · Boom (België)"
+			<QuoteForm sourcePage={tomorrowlandPath} festival="Tomorrowland 2027 · Boom (België)"
 				submitLabel="Vraag mijn Tomorrowland-offerte aan"
 				messagePlaceholder="Vermeld jullie weekend, eventuele tussenstops, bagage en overige wensen." />
 		</section>

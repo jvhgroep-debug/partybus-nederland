@@ -1,3 +1,7 @@
+# 3 december 2026 — Tomorrowland landelijke aanvraag
+
+- De Tomorrowland-pagina heeft landelijke teksten en gebruikt het algemene formulier en WhatsApp-contact van Partybus Nederland. Vertrekplaats wordt door de bezoeker ingevuld. De gekozen festivaldata, foto's en URL blijven behouden.
+
 # 3 december 2026 — foto’s en opmaak Tomorrowland
 
 - Nieuwe hoofdfoto van Tomorrowland 2026 in Boom door Ludovic Delot (Wikimedia Commons, CC BY 4.0), lokaal geoptimaliseerd voor mobiel en desktop. Wagenparkfoto van The Experience van StarTransfer toegevoegd. De Brabantse ritten lopen via Prestige Coach Service.
