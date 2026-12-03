@@ -1,3 +1,8 @@
+# 3 december 2026 — foto’s en opmaak Tomorrowland
+
+- Nieuwe hoofdfoto van Tomorrowland 2026 in Boom door Ludovic Delot (Wikimedia Commons, CC BY 4.0), lokaal geoptimaliseerd voor mobiel en desktop. Wagenparkfoto van The Experience van StarTransfer toegevoegd. De Brabantse ritten lopen via Prestige Coach Service.
+- Opmaak van hero, weekendkeuze en terugreis aangepast. Build, interne links, assets en SEO gecontroleerd.
+
 # 3 december 2026 — Tomorrowland 2027 in Boom
 
 - Nieuwe festivalpagina op `/festivals/tomorrowland/`. De organisator bevestigt 16–18 en 23–25 juli 2027 in De Schorre, Boom. De Brabantse kalender is bijgewerkt en de festivalhub, Rotterdam-route en beide sitemaps verwijzen naar de pagina.

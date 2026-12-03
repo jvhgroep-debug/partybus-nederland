@@ -5,7 +5,7 @@ import Button from '../../components/buttons/Button.astro';
 import QuoteForm from '../../components/forms/QuoteForm.astro';
 import GuideFaqList from '../../components/guides/GuideFaqList.astro';
 import { tomorrowlandPath, tomorrowlandOfficial, tomorrowlandTravel, tomorrowlandWeekends } from '../../data/festivals/tomorrowland';
-import { prestigeCoachService, prestigeCoachServiceCityMedia } from '../../data/partners/prestigeCoachService';
+import { prestigeCoachService } from '../../data/partners/prestigeCoachService';
 import { noordBrabantFooter } from '../../data/settings/regionalFooters';
 import { buildNoordBrabantWhatsappTrackingContext } from '../../lib/partnerWhatsappTracking';
 import { buildBreadcrumbSchema, buildFaqPageSchema, buildWebPageSchema } from '../../lib/guides/schema';
@@ -14,7 +14,9 @@ const title = 'Partybus naar Tomorrowland 2027 in Boom | Partybus Nederland';
 const description = 'Met een partybus naar Tomorrowland in Boom op 16–18 of 23–25 juli 2027? Vraag groepsvervoer vanuit Brabant naar De Schorre aan bij Prestige Coach Service.';
 const origin = 'https://www.partybusnederland.nl';
 const canonical = origin + tomorrowlandPath;
-const hero = prestigeCoachServiceCityMedia.desktopHeroes[1];
+const festivalPhoto = '/images/festivals/tomorrowland-2026-boom-1280.webp';
+const festivalPhotoMobile = '/images/festivals/tomorrowland-2026-boom-640.webp';
+const festivalPhotoSource = 'https://commons.wikimedia.org/wiki/File:Tomorrowland_2026_Mainstage_Night_Show_Boom_Belgium.jpg';
 const quoteHref = tomorrowlandPath + '#offerte';
 const phone = prestigeCoachService.publicProfile.whatsapp.phone;
 const departureCities = [
@@ -64,20 +66,31 @@ const schema = [
 ];
 ---
 <BaseLayout title={title} titleExact description={description} canonical={canonical}
-	ogImage={origin + hero.src} preloadImage={hero.src} jsonLd={schema} pageQuoteHref={quoteHref}
+	ogImage={origin + festivalPhoto} jsonLd={schema} pageQuoteHref={quoteHref}
 	pageWhatsapp={{ href: whatsappHref(), label: 'WhatsApp Prestige Coach Service' }}
 	regionalFooter={noordBrabantFooter}
 	partnerWhatsappTracking={buildNoordBrabantWhatsappTrackingContext({
 		municipalitySlug: null, municipalityName: 'Noord-Brabant', pagePath: tomorrowlandPath, pageType: 'province',
 	})}>
 	<header class="boom-hero">
-		<PartnerImage class="boom-photo" {...hero} sizes="100vw" loading="eager" fetchpriority="high" />
-		<div class="section__inner boom-hero-copy">
-			<nav aria-label="Broodkruimelnavigatie"><a href="/festivals/">Festivalvervoer</a> / <span aria-current="page">Tomorrowland</span></nav>
-			<p class="eyebrow">De Schorre · Boom, België</p>
-			<h1>Met de partybus naar Tomorrowland 2027</h1>
-			<p class="lead">Vertrek samen vanuit Noord-Brabant en regel jullie heenrit en terugreis met Prestige Coach Service. Kies je festivalweekend en vraag een offerte voor je groep aan.</p>
-			<Button href={quoteHref} size="lg">Vraag een ritofferte aan</Button>
+		<div class="section__inner boom-intro">
+			<div class="boom-hero-copy">
+				<nav aria-label="Broodkruimelnavigatie"><a href="/festivals/">Festivalvervoer</a> / <span aria-current="page">Tomorrowland</span></nav>
+				<p class="eyebrow">De Schorre · Boom, België</p>
+				<h1>Met de partybus naar <span>Tomorrowland 2027</span></h1>
+				<p class="lead">Samen naar Boom en samen weer naar huis. Vraag bij Prestige Coach Service een heenrit, terugrit of retour aan vanuit Noord-Brabant.</p>
+				<div class="hero-actions">
+					<Button href={quoteHref} size="lg">Vraag een ritofferte aan</Button>
+					<a class="weekend-link" href="#weekends">Bekijk de festivalweekenden</a>
+				</div>
+			</div>
+			<figure class="boom-festival-photo">
+				<img src={festivalPhoto} srcset={`${festivalPhotoMobile} 640w, ${festivalPhoto} 1280w`}
+					sizes="(max-width: 850px) calc(100vw - 36px), (max-width: 1240px) 55vw, 700px"
+					width="1280" height="853" fetchpriority="high" decoding="async"
+					alt="Het hoofdpodium van Tomorrowland in Boom met lichtshows en publiek in 2026" />
+				<figcaption>Tomorrowland 2026 · Foto <a href={festivalPhotoSource}>Ludovic Delot</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Verkleind</figcaption>
+			</figure>
 		</div>
 	</header>
 
@@ -105,12 +118,21 @@ const schema = [
 				<p>Vertrek bijvoorbeeld vanuit {departureCities.map((city, index) => <><a href={city.path}>{city.name}</a>{index < departureCities.length - 2 ? ', ' : index === departureCities.length - 2 ? ' of ' : ''}</>)}. Geef bij een groep uit verschillende steden één voorkeursadres en eventuele extra opstapplaatsen door. Vraag vanuit Rotterdam naar de mogelijkheden voor <a href="/partybus-rotterdam-tomorrowland/">de route Rotterdam–Tomorrowland</a>.</p>
 				<p>De Schorre ligt in Boom tussen Antwerpen en Brussel. Houd bij jullie aankomst rekening met de wandeling van de afzetzone naar de ingang. De organisator publiceert <a href={tomorrowlandTravel}>de precieze reisinformatie</a> dichter bij het festival. Spreek het definitieve buspunt af met de vervoerder.</p>
 			</div>
-			<aside aria-labelledby="return-heading">
-				<h3 id="return-heading">De terugrit regelen</h3>
-				<p><strong>Dagbezoek:</strong> geef aan of je na de laatste set vertrekt. Zet bij vertrek na middernacht de nieuwe kalenderdatum in je aanvraag.</p>
-				<p><strong>Weekend met DreamVille:</strong> geef de breng- en ophaaldag apart door. Vermeld hoeveel tenten en tassen er mee moeten.</p>
-				<p>Deel vóór vertrek de locatiepin en verzameltijd met iedereen in de groep.</p>
-			</aside>
+			<figure class="boom-bus-photo">
+				<PartnerImage src="/images/partners/startransfer/experience-buiten.webp" width={1140} height={475}
+					sizes="(max-width: 850px) calc(100vw - 36px), 50vw" loading="lazy"
+					alt="The Experience-bus van StarTransfer aan de kust bij zonsondergang" />
+				<figcaption>The Experience · Wagenparkfoto StarTransfer</figcaption>
+			</figure>
+		</section>
+
+		<section class="return-guide" aria-labelledby="return-heading">
+			<h2 id="return-heading">Welke terugrit past bij jullie?</h2>
+			<div class="return-options">
+				<div><h3>Een dag naar het festival</h3><p>Vertrek je na de laatste set en na middernacht? Vul dan de nieuwe kalenderdatum in bij de gewenste ophaaltijd.</p></div>
+				<div><h3>Een weekend met DreamVille</h3><p>Geef de breng- en ophaaldag apart door en vermeld hoeveel tenten en tassen er mee moeten.</p></div>
+			</div>
+			<p>Deel vóór vertrek de afgesproken locatiepin en verzameltijd met je groep.</p>
 		</section>
 
 		<section class="request" id="offerte" aria-labelledby="offerte-title">
@@ -129,39 +151,47 @@ const schema = [
 
 <style>
 	.boom-hero {
-		position: relative;
-		isolation: isolate;
-		background: #171416;
+		background: radial-gradient(ellipse at 75% 28%, #2b1936, #141019 62%);
 		color: #fff;
-		padding-block: calc(var(--header-height) + clamp(2rem, 6vw, 5rem)) clamp(3rem, 8vw, 7rem);
+		padding-block: calc(var(--header-height) + clamp(1.5rem, 4vw, 3.25rem)) clamp(2rem, 5vw, 4rem);
 	}
-	.boom-photo, .boom-hero::after { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -2; }
-	.boom-photo { object-fit: cover; object-position: 65% center; }
-	.boom-hero::after {
-		content: '';
-		z-index: -1;
-		background: linear-gradient(90deg, #100f12f5 5%, #100f12d9 46%, #100f1252 100%);
-	}
-	.boom-hero nav { margin-bottom: 2.5rem; }
+	.boom-intro { display: grid; grid-template-columns: minmax(0, .95fr) minmax(0, 1.15fr); gap: clamp(1.5rem, 4vw, 3.5rem); align-items: center; }
+	.boom-hero nav { margin-bottom: clamp(1.25rem, 3vw, 2.5rem); color: #e2d5e6; font-size: .95rem; }
 	.eyebrow { margin-bottom: .55rem; font-weight: 700; }
-	.boom-hero .eyebrow { color: #f9dfa0; }
-	h1 { max-width: 17ch; margin-block: 0 1rem; font-size: clamp(2.55rem, 6vw, 5.45rem); line-height: 1.04; }
-	.lead { max-width: 54ch; margin-bottom: 1.8rem; }
+	.boom-hero .eyebrow, h1 span { color: #ffdc92; }
+	h1 { max-width: 18ch; margin-block: 0 1rem; font-size: clamp(2.25rem, 4.6vw, 4.75rem); line-height: 1.06; letter-spacing: -.035em; overflow-wrap: break-word; }
+	h1 span { display: block; }
+	.lead { max-width: 47ch; margin-bottom: 1.4rem; color: #f2eaf2; }
+	.hero-actions { display: flex; align-items: flex-start; flex-direction: column; gap: .85rem; }
+	.hero-actions .btn { background: #ffdc92; color: #291a28; }
+	.hero-actions .btn:hover { background: #ffe8b4; }
+	.weekend-link { color: #f2eaf2; text-decoration: underline; text-underline-offset: .2em; }
+	.boom-festival-photo, .boom-bus-photo { margin: 0; min-width: 0; }
+	.boom-festival-photo img, .boom-bus-photo img { display: block; width: 100%; height: auto; border-radius: 1.15rem; }
+	.boom-festival-photo img { box-shadow: 0 1rem 3.5rem #08060a9c; }
+	figcaption { margin-top: .65rem; font-size: .875rem; }
+	.boom-festival-photo figcaption { color: #eadde9; }
 	.boom-content { padding-block: clamp(2.5rem, 6vw, 4.5rem); display: grid; gap: clamp(2.5rem, 6vw, 4.5rem); }
 	.boom-content h2 { margin-top: 0; font-size: clamp(1.65rem, 3.3vw, 2.7rem); line-height: 1.15; }
-	.weekends, .planning { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
-	.weekend, .planning aside, .request { border: 1px solid #dfd4b8; border-radius: 1rem; padding: clamp(1.1rem, 3vw, 2rem); }
-	.weekend { background: #faf4e6; }
+	.weekends, .planning, .return-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+	.weekend, .return-guide, .request { border-radius: 1rem; padding: clamp(1.1rem, 3vw, 2rem); }
+	.weekend { background: #241a2b; color: #fff; border: 1px solid #4e3958; }
+	.weekend h3 { color: #f2d9fb; }
 	h3 { margin-block: 0 .45rem; }
-	.weekend p { margin-block: 0 1rem; font-size: clamp(1.3rem, 2.5vw, 1.8rem); font-weight: 700; }
-	.planning { gap: clamp(1.4rem, 4vw, 3.75rem); align-items: start; }
-	.planning aside { background: #f6f5f2; }
-	.planning aside p:last-child { margin-bottom: 0; }
-	.boom-content p a, .boom-hero nav a { text-decoration: underline; text-underline-offset: .2em; }
+	.weekend p { margin-block: 0 1rem; font-size: clamp(1.35rem, 2.7vw, 2.05rem); font-weight: 700; }
+	.planning { gap: clamp(1.4rem, 4vw, 3.75rem); align-items: center; }
+	.boom-bus-photo { color: #514b53; }
+	.return-guide { background: #f5edf6; border: 1px solid #e6d9e8; }
+	.return-options p { margin-bottom: 0; }
+	.boom-content p a, .boom-hero nav a, figcaption a { text-decoration: underline; text-underline-offset: .2em; }
 	.source-note { margin-top: .7rem; }
-	.request { max-width: 59rem; width: 100%; margin-inline: auto; background: #fff; scroll-margin-top: calc(var(--header-height) + 1rem); }
-	@media (max-width: 700px) {
-		.weekends, .planning { grid-template-columns: minmax(0, 1fr); }
-		.boom-hero::after { background: #100f12ba; }
+	.request { max-width: 59rem; width: 100%; margin-inline: auto; background: #fff; border: 1px solid #dfd4b8; }
+	#weekends, #offerte { scroll-margin-top: calc(var(--header-height) + 1rem); }
+	@media (max-width: 850px) {
+		.boom-intro, .planning { grid-template-columns: minmax(0, 1fr); }
+		.boom-hero h1 { max-width: 19ch; }
+	}
+	@media (max-width: 640px) {
+		.weekends, .return-options { grid-template-columns: minmax(0, 1fr); }
 	}
 </style>
