@@ -1,3 +1,43 @@
+#4december — oorspronkelijk Tourgo-slot skipped-quality
+
+{
+  "website": "www.partybusnederland.nl",
+  "slotId": "www.partybusnederland.nl|2026-12-04|1",
+  "originalScheduledAt": "2026-12-04T04:00:00+04:00",
+  "publishAt": "2026-12-04T04:00:00+04:00",
+  "type": "Tourgo Partybussen / Zuid-Holland",
+  "status": "skipped-quality",
+  "published": false,
+  "noAutomaticCatchup": true,
+  "qualityReviewedAt": "2026-12-04T00:04:15Z",
+  "qualitySkipReason": "Compared all current knowledge articles, regional planning/service/landing sources and current public hub. New candidates were rejected on concrete overlap: revised-offer/version comparison repeats ritWijzigenZeeland and groepsgrootteWijzigen; vehicle-photo versus confirmed execution repeats busVoorkeur; festival-ticket versus bus booking is already explicit in festival landings/regional planning; participant-list/contact handover is already explicit in tweeBussen, organisatorBrabant and aanwezigheid. Food/stop, bagage, toilet, departure point, timing and group-role alternatives are already covered. No sufficiently distinct useful answer supported by current Tourgo services emerged. No thin partner/city/event variant or later catch-up.",
+  "sources": [
+    "src/data/kennisbank/articles/ritWijzigenZeeland.ts",
+    "src/data/kennisbank/articles/groepsgrootteWijzigen.ts",
+    "src/data/kennisbank/articles/busVoorkeur.ts",
+    "src/data/kennisbank/articles/tweeBussen.ts",
+    "src/data/kennisbank/articles/organisatorBrabant.ts",
+    "src/data/kennisbank/articles/aanwezigheid.ts",
+    "src/data/kennisbank/regionalPlanningContent.ts",
+    "src/data/partners/tourgoPartybussen.ts",
+    "src/pages/festivals/tomorrowland.astro",
+    "https://www.partybusnederland.nl/kennisbank/"
+  ],
+  "priorPublicationCheck": {
+    "main": "0ec8edea0aca4883488fdd4cdffb6bdcfd3d71bf",
+    "previousProduction": "76755f5c-2780-4e29-bb85-322dba122282 completed/success freshly checked",
+    "actions": 0,
+    "openPRs": 0,
+    "previousRun": "c9924020-7530-832a-aa5b-f2699e67bb4d completed",
+    "ownRun": "af85014e-9b3c-832a-872c-3fb011b9fcff",
+    "sharedLockClaimed": false
+  },
+  "rotation": "Skip has no publication and does not consume partner turn. Remaining planned original slots continue Tourgo → Westland/Utrecht → StarTransfer → Algemeen → Prestige; last published Westland25November wasAmsterdam. This is category selection for existing future slots, not catch-up for this terminal skipped slot.",
+  "runtimeChanged": false
+}
+
+48slotidentiteiten/datums,15cancelledposities en alle gepubliceerde artikelen behouden. Alleen toekomstige categorieën herverdeeld na terminalkwaliteitsskip; geen extra positie of automatische inhaalpublicatie. Alle650actueleGitHubblobs lokaal exact geverifieerd inclusief handmatige3DecemberTomorrowlandfoto’s/landelijke route, formulieren en partnerdata. Geen renderer/build nodig voor deze metadatawijziging; geen HTML/assets/overzicht/sitemap/deploymentwijziging. Bestaande geautoriseerde sites blijven actief tot hun einddatum.
+
 # 3 december 2026 — Tomorrowland landelijke aanvraag
 
 - De Tomorrowland-pagina heeft landelijke teksten en gebruikt het algemene formulier en WhatsApp-contact van Partybus Nederland. Vertrekplaats wordt door de bezoeker ingevuld. De gekozen festivaldata, foto's en URL blijven behouden.

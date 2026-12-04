@@ -684,10 +684,13 @@
       "scheduledAt": "2026-12-04T04:00:00+04:00",
       "timezone": "Asia/Dubai",
       "type": "Tourgo Partybussen / Zuid-Holland",
-      "status": "planned",
+      "status": "skipped-quality",
       "published": false,
       "previousType": "Algemeen",
-      "scheduleActive": true
+      "scheduleActive": true,
+      "noAutomaticCatchup": true,
+      "qualityReviewedAt": "2026-12-04T00:04:15Z",
+      "qualitySkipReason": "Compared all current knowledge articles, regional planning/service/landing sources and current public hub. New candidates were rejected on concrete overlap: revised-offer/version comparison repeats ritWijzigenZeeland and groepsgrootteWijzigen; vehicle-photo versus confirmed execution repeats busVoorkeur; festival-ticket versus bus booking is already explicit in festival landings/regional planning; participant-list/contact handover is already explicit in tweeBussen, organisatorBrabant and aanwezigheid. Food/stop, bagage, toilet, departure point, timing and group-role alternatives are already covered. No sufficiently distinct useful answer supported by current Tourgo services emerged. No thin partner/city/event variant or later catch-up."
     },
     {
       "slotId": "www.partybusnederland.nl|2026-12-07|1",
@@ -695,11 +698,13 @@
       "originalScheduledDate": "2026-12-07",
       "scheduledAt": "2026-12-07T04:00:00+04:00",
       "timezone": "Asia/Dubai",
-      "type": "Party Bussen Westland / Utrecht",
+      "type": "Tourgo Partybussen / Zuid-Holland",
       "status": "planned",
       "published": false,
       "previousType": "Prestige Coach Service / Noord-Brabant",
-      "scheduleActive": true
+      "scheduleActive": true,
+      "typeBeforeQualityReview": "Party Bussen Westland / Utrecht",
+      "rotationReviewAt": "2026-12-04T00:04:15Z"
     },
     {
       "slotId": "www.partybusnederland.nl|2026-12-08|1",
@@ -720,11 +725,13 @@
       "originalScheduledDate": "2026-12-09",
       "scheduledAt": "2026-12-09T04:00:00+04:00",
       "timezone": "Asia/Dubai",
-      "type": "StarTransfer / Zeeland",
+      "type": "Party Bussen Westland / Utrecht",
       "status": "planned",
       "published": false,
       "previousType": "Party Bussen Westland / Utrecht en Amsterdam afwisselend",
-      "scheduleActive": true
+      "scheduleActive": true,
+      "typeBeforeQualityReview": "StarTransfer / Zeeland",
+      "rotationReviewAt": "2026-12-04T00:04:15Z"
     },
     {
       "slotId": "www.partybusnederland.nl|2026-12-10|1",
@@ -745,11 +752,13 @@
       "originalScheduledDate": "2026-12-11",
       "scheduledAt": "2026-12-11T04:00:00+04:00",
       "timezone": "Asia/Dubai",
-      "type": "Algemeen",
+      "type": "StarTransfer / Zeeland",
       "status": "planned",
       "published": false,
       "previousType": "Algemeen",
-      "scheduleActive": true
+      "scheduleActive": true,
+      "typeBeforeQualityReview": "Algemeen",
+      "rotationReviewAt": "2026-12-04T00:04:15Z"
     },
     {
       "slotId": "www.partybusnederland.nl|2026-12-14|1",
@@ -757,11 +766,13 @@
       "originalScheduledDate": "2026-12-14",
       "scheduledAt": "2026-12-14T04:00:00+04:00",
       "timezone": "Asia/Dubai",
-      "type": "Prestige Coach Service / Noord-Brabant",
+      "type": "Algemeen",
       "status": "planned",
       "published": false,
       "previousType": "Prestige Coach Service / Noord-Brabant",
-      "scheduleActive": true
+      "scheduleActive": true,
+      "typeBeforeQualityReview": "Prestige Coach Service / Noord-Brabant",
+      "rotationReviewAt": "2026-12-04T00:04:15Z"
     },
     {
       "slotId": "www.partybusnederland.nl|2026-12-15|1",
@@ -782,11 +793,13 @@
       "originalScheduledDate": "2026-12-16",
       "scheduledAt": "2026-12-16T04:00:00+04:00",
       "timezone": "Asia/Dubai",
-      "type": "Tourgo Partybussen / Zuid-Holland",
+      "type": "Prestige Coach Service / Noord-Brabant",
       "status": "planned",
       "published": false,
       "previousType": "Party Bussen Westland / Utrecht en Amsterdam afwisselend",
-      "scheduleActive": true
+      "scheduleActive": true,
+      "typeBeforeQualityReview": "Tourgo Partybussen / Zuid-Holland",
+      "rotationReviewAt": "2026-12-04T00:04:15Z"
     },
     {
       "slotId": "www.partybusnederland.nl|2026-12-17|1",
@@ -807,11 +820,13 @@
       "originalScheduledDate": "2026-12-18",
       "scheduledAt": "2026-12-18T04:00:00+04:00",
       "timezone": "Asia/Dubai",
-      "type": "Party Bussen Westland / Amsterdam",
+      "type": "Tourgo Partybussen / Zuid-Holland",
       "status": "planned",
       "published": false,
       "previousType": "Algemeen",
-      "scheduleActive": true
+      "scheduleActive": true,
+      "typeBeforeQualityReview": "Party Bussen Westland / Amsterdam",
+      "rotationReviewAt": "2026-12-04T00:04:15Z"
     },
     {
       "slotId": "www.partybusnederland.nl|2026-12-21|1",
@@ -819,11 +834,13 @@
       "originalScheduledDate": "2026-12-21",
       "scheduledAt": "2026-12-21T04:00:00+04:00",
       "timezone": "Asia/Dubai",
-      "type": "StarTransfer / Zeeland",
+      "type": "Party Bussen Westland / Amsterdam",
       "status": "planned",
       "published": false,
       "previousType": "Prestige Coach Service / Noord-Brabant",
-      "scheduleActive": true
+      "scheduleActive": true,
+      "typeBeforeQualityReview": "StarTransfer / Zeeland",
+      "rotationReviewAt": "2026-12-04T00:04:15Z"
     },
     {
       "slotId": "www.partybusnederland.nl|2026-12-22|1",
@@ -844,11 +861,13 @@
       "originalScheduledDate": "2026-12-23",
       "scheduledAt": "2026-12-23T04:00:00+04:00",
       "timezone": "Asia/Dubai",
-      "type": "Algemeen",
+      "type": "StarTransfer / Zeeland",
       "status": "planned",
       "published": false,
       "previousType": "Party Bussen Westland / Utrecht en Amsterdam afwisselend",
-      "scheduleActive": true
+      "scheduleActive": true,
+      "typeBeforeQualityReview": "Algemeen",
+      "rotationReviewAt": "2026-12-04T00:04:15Z"
     },
     {
       "slotId": "www.partybusnederland.nl|2026-12-24|1",
@@ -869,11 +888,13 @@
       "originalScheduledDate": "2026-12-25",
       "scheduledAt": "2026-12-25T04:00:00+04:00",
       "timezone": "Asia/Dubai",
-      "type": "Prestige Coach Service / Noord-Brabant",
+      "type": "Algemeen",
       "status": "planned",
       "published": false,
       "previousType": "Algemeen",
-      "scheduleActive": true
+      "scheduleActive": true,
+      "typeBeforeQualityReview": "Prestige Coach Service / Noord-Brabant",
+      "rotationReviewAt": "2026-12-04T00:04:15Z"
     },
     {
       "slotId": "www.partybusnederland.nl|2026-12-28|1",
@@ -881,11 +902,13 @@
       "originalScheduledDate": "2026-12-28",
       "scheduledAt": "2026-12-28T04:00:00+04:00",
       "timezone": "Asia/Dubai",
-      "type": "Tourgo Partybussen / Zuid-Holland",
+      "type": "Prestige Coach Service / Noord-Brabant",
       "status": "planned",
       "published": false,
       "previousType": "Prestige Coach Service / Noord-Brabant",
-      "scheduleActive": true
+      "scheduleActive": true,
+      "typeBeforeQualityReview": "Tourgo Partybussen / Zuid-Holland",
+      "rotationReviewAt": "2026-12-04T00:04:15Z"
     },
     {
       "slotId": "www.partybusnederland.nl|2026-12-29|1",
@@ -906,11 +929,13 @@
       "originalScheduledDate": "2026-12-30",
       "scheduledAt": "2026-12-30T04:00:00+04:00",
       "timezone": "Asia/Dubai",
-      "type": "Party Bussen Westland / Utrecht",
+      "type": "Tourgo Partybussen / Zuid-Holland",
       "status": "planned",
       "published": false,
       "previousType": "Party Bussen Westland / Utrecht en Amsterdam afwisselend",
-      "scheduleActive": true
+      "scheduleActive": true,
+      "typeBeforeQualityReview": "Party Bussen Westland / Utrecht",
+      "rotationReviewAt": "2026-12-04T00:04:15Z"
     }
   ],
   "cadence": "MO/WE/FR: one article per day, three per complete week",
@@ -924,5 +949,10 @@
   ],
   "rotationBasis": "Laatste gepubliceerde6November was Algemeen; volgendePrestige. LaatsteWestland4November wasAmsterdam; volgendeUtrecht. Geen weekreset.",
   "cancelledTopicsRetained": true,
-  "qualitySkipStatus": "skipped-quality"
+  "qualitySkipStatus": "skipped-quality",
+  "rotationReviewAfterQualitySkip": {
+    "slotId": "www.partybusnederland.nl|2026-12-04|1",
+    "reviewedAt": "2026-12-04T00:04:15Z",
+    "explanation": "Skip has no publication and does not consume partner turn. Remaining planned original slots continue Tourgo → Westland/Utrecht → StarTransfer → Algemeen → Prestige; last published Westland25November wasAmsterdam. This is category selection for existing future slots, not catch-up for this terminal skipped slot."
+  }
 }
