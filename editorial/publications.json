@@ -888,5 +888,37 @@
     },
     "rotation": "Skip has no publication and does not consume partner turn. Remaining planned original slots continue Tourgo → Westland/Utrecht → StarTransfer → Algemeen → Prestige; last published Westland25November wasAmsterdam. This is category selection for existing future slots, not catch-up for this terminal skipped slot.",
     "runtimeChanged": false
+  },
+  {
+    "website": "www.partybusnederland.nl",
+    "slotId": "www.partybusnederland.nl|2026-12-07|1",
+    "originalScheduledAt": "2026-12-07T04:00:00+04:00",
+    "publishAt": "2026-12-07T04:00:00+04:00",
+    "type": "Tourgo Partybussen / Zuid-Holland",
+    "status": "skipped-quality",
+    "published": false,
+    "noAutomaticCatchup": true,
+    "qualitySkipReason": "De vertrekadresgids en regionale planning behandelen al aansluitingen op ander vervoer. De terreintoegangsgids behandelt aanmelden, kenteken en locatiecontact. Verschillende eindadressen en terugreisgroepen staan in de terugritgids; een tussenstop en aparte locatie- en vervoerbevestigingen staan in de maaltijdstopgids. Het actuele Tourgo-aanbod levert geen aanvullende bevestigde informatie waarmee deze vragen een eigen nuttig artikel worden.",
+    "qualityReviewedAt": "2026-12-07T04:01:34.023561+04:00",
+    "sources": [
+      "src/data/kennisbank/articles/vertrekadressen.ts",
+      "src/data/kennisbank/regionalPlanningContent.ts",
+      "src/data/kennisbank/articles/terreinToegang.ts",
+      "src/data/kennisbank/articles/terugritGroepskeuze.ts",
+      "src/data/kennisbank/articles/maaltijdstop.ts",
+      "src/data/partners/tourgoPartybussen.ts",
+      "https://www.partybusnederland.nl/kennisbank/",
+      "https://www.partybusnederland.nl/provincies/zuid-holland/"
+    ],
+    "priorPublicationCheck": {
+      "main": "eaf08e80fe382ce2fce778f57ba9e521768f0847",
+      "latestActualDeployment": "76755f5c-2780-4e29-bb85-322dba122282 completed/success",
+      "openPRs": 0,
+      "activeActions": 0,
+      "previousCentral03Run": "completed, no publication",
+      "checkedAt": "2026-12-07T04:01:34.023561+04:00"
+    },
+    "rotation": "Skip has no publication and does not consume Tourgo turn. Westland uses Utrecht and Amsterdam in order.",
+    "runtimeChanged": false
   }
 ]
