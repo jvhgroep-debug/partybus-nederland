@@ -15,6 +15,7 @@ import KnowledgeHub from '../components/home/KnowledgeHub.astro';
 import CTA from '../components/home/CTA.astro';
 import SafetyAndPartners from '../components/home/SafetyAndPartners.astro';
 import { bookingTips, compareChecklist, pricingFactors } from '../data/guides/partybusInfo';
+import { tomorrowlandPath } from '../data/festivals/tomorrowland';
 import { homeFaqs } from '../data/settings/faq-home';
 
 const faqSchema = {
@@ -53,8 +54,8 @@ const websiteSchema = {
 ---
 
 <BaseLayout
-	title="Partybus huren | Vergelijk prijs, bus en ritvoorwaarden"
-	description="Partybus of feestbus huren? Kies je vertrekplaats, bekijk prijsfactoren en plan de heen- en terugrit. Vraag gratis offertes aan voor jouw groep."
+	title="Partybus huren in Nederland | Vergelijk gratis offertes"
+	description="Huur een partybus voor je festival, feest of bedrijfsuitje. Geef je vertrekplaats en groepsgrootte door en vergelijk offertes van partybusaanbieders."
 	titleExact={true}
 	jsonLd={[organizationSchema, websiteSchema, faqSchema]}
 >
@@ -73,6 +74,10 @@ const websiteSchema = {
 	<DepartureRegions />
 	<HowItWorks />
 	<Services />
+	<section class="section"><div class="section__inner">
+		<h2>Met de partybus naar een festival</h2>
+		<p>Bekijk hoe je <a href="/gidsen/festival-vervoer/">festivalvervoer voor je groep regelt</a>. Ga je naar Boom in België? Bekijk de <a href={tomorrowlandPath}>partybus naar Tomorrowland vanuit Nederland</a> en vraag vervoer voor jullie festivalweekend aan.</p>
+	</div></section>
 	<SafetyAndPartners />
 	<Reviews />
 	<InfoGuide
