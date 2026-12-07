@@ -1,3 +1,9 @@
+# 7 december — Tourgo-slot skipped-quality
+
+De vertrekadresgids en regionale planning behandelen al aansluitingen op ander vervoer. De terreintoegangsgids behandelt aanmelden, kenteken en locatiecontact. Verschillende eindadressen en terugreisgroepen staan in de terugritgids; een tussenstop en aparte locatie- en vervoerbevestigingen staan in de maaltijdstopgids. Het actuele Tourgo-aanbod levert geen aanvullende bevestigde informatie waarmee deze vragen een eigen nuttig artikel worden.
+
+Besluit, bronnen en productiecontrole staan in kalender en register. De partnerrotatie loopt door zonder extra slot of wijziging op de website.
+
 #4december — oorspronkelijk Tourgo-slot skipped-quality
 
 {
