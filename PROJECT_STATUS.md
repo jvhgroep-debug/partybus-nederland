@@ -1,9 +1,9 @@
-# 9 december 2026 — Tourgo-artikel voorbereid
+# 9 december 2026 — Tourgo-artikel publiek gecontroleerd
 
-Eigen dj-apparatuur mee in de partybus? Dit stem je af met Tourgo
+**Eigen dj-apparatuur mee in de partybus? Dit stem je af met Tourgo**
 https://www.partybusnederland.nl/kennisbank/tourgo-eigen-dj-apparatuur-partybus/
 
-Origineel slot Tourgo van 9 december 04:00; bronstatus source-written. Actuele Tourgo-bron, overlap, goedgekeurde foto en voorafgaande productiecontrole staan in het publicatieregister. Productie en het echte domein nog te controleren.
+Slot 9 december om 04:00 Dubai, werkelijk gepubliceerd op `2026-12-09T04:06:54.114438+04:00`. Broncommit `a8f506f76efd3a7d6bf81dfd17d4d0b65d10a768`, PR #61, productiecommit `8ff0483d1e41e657dc78c2d279e593020ddfed21`, Cloudflare Pages-deployment `a920c54c-a4a3-4cb3-93b7-0c8afb44041d` geslaagd. Om `2026-12-09T04:10:53.838859+04:00` gecontroleerd op het echte domein: artikel, foto, kennisbank, regionale context en XML-sitemap. Bijgevoegd in het register: primaire Tourgo-bron, beeldtoestemming en overlapcontrole. Build (609 pagina’s), SEO, links/assets en gesimuleerde WhatsApp- en offertest geslaagd. Geen bericht of aanvraag verstuurd. Dit is alleen de bronregistratie na verificatie.
 
 # 7 december — Tourgo-slot skipped-quality
 

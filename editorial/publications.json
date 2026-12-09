@@ -930,8 +930,8 @@
     "type": "Tourgo Partybussen / Zuid-Holland",
     "language": "nl-NL",
     "searchIntent": "Welke gegevens geef je door als een eigen dj zijn apparatuur wil meenemen naar een Tourgo-partybus, en wie bevestigt de aansluiting en test?",
-    "status": "source-written",
-    "published": false,
+    "status": "public-verified",
+    "published": true,
     "title": "Eigen dj-apparatuur mee in de partybus? Dit stem je af met Tourgo",
     "url": "https://www.partybusnederland.nl/kennisbank/tourgo-eigen-dj-apparatuur-partybus/",
     "photoSource": "/images/partners/tourgo-partybussen/tourgo-partybussen-exclusive-detail.webp",
@@ -955,6 +955,24 @@
       "actions": 0,
       "openPRs": 0,
       "previousCentralRun": "9 december 03:00 afgerond; geen Partybus-mutatie"
+    },
+    "contentCommit": "a8f506f76efd3a7d6bf81dfd17d4d0b65d10a768",
+    "productionCommit": "8ff0483d1e41e657dc78c2d279e593020ddfed21",
+    "deploymentId": "a920c54c-a4a3-4cb3-93b7-0c8afb44041d",
+    "publicVerifiedAt": "2026-12-09T04:10:53.838859+04:00",
+    "pullRequest": 61,
+    "deploymentStatus": "completed/success",
+    "verification": {
+      "article": "https://www.partybusnederland.nl/kennisbank/tourgo-eigen-dj-apparatuur-partybus/",
+      "photo": "https://www.partybusnederland.nl/images/partners/tourgo-partybussen/tourgo-partybussen-exclusive-detail.webp",
+      "overview": "https://www.partybusnederland.nl/kennisbank/",
+      "context": "https://www.partybusnederland.nl/provincies/zuid-holland/",
+      "sitemap": "https://www.partybusnederland.nl/sitemap.xml",
+      "checks": [
+        "609-page build and SEO/link/asset checks",
+        "Mocked partner WhatsApp and complete quote tests",
+        "Actual domain article, main photo, knowledge hub, regional context and XML sitemap fetched; article metadata and route checked; no real request sent"
+      ]
     }
   }
 ]
