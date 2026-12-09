@@ -1,3 +1,10 @@
+# 9 december 2026 — Tourgo-artikel voorbereid
+
+Eigen dj-apparatuur mee in de partybus? Dit stem je af met Tourgo
+https://www.partybusnederland.nl/kennisbank/tourgo-eigen-dj-apparatuur-partybus/
+
+Origineel slot Tourgo van 9 december 04:00; bronstatus source-written. Actuele Tourgo-bron, overlap, goedgekeurde foto en voorafgaande productiecontrole staan in het publicatieregister. Productie en het echte domein nog te controleren.
+
 # 7 december — Tourgo-slot skipped-quality
 
 De vertrekadresgids en regionale planning behandelen al aansluitingen op ander vervoer. De terreintoegangsgids behandelt aanmelden, kenteken en locatiecontact. Verschillende eindadressen en terugreisgroepen staan in de terugritgids; een tussenstop en aparte locatie- en vervoerbevestigingen staan in de maaltijdstopgids. Het actuele Tourgo-aanbod levert geen aanvullende bevestigde informatie waarmee deze vragen een eigen nuttig artikel worden.
