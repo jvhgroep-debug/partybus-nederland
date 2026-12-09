@@ -920,5 +920,41 @@
     },
     "rotation": "Skip has no publication and does not consume Tourgo turn. Westland uses Utrecht and Amsterdam in order.",
     "runtimeChanged": false
+  },
+  {
+    "website": "www.partybusnederland.nl",
+    "slotId": "www.partybusnederland.nl|2026-12-09|1",
+    "originalScheduledAt": "2026-12-09T04:00:00+04:00",
+    "publishAt": "2026-12-09T04:00:00+04:00",
+    "datePublished": "2026-12-09T04:06:54.114438+04:00",
+    "type": "Tourgo Partybussen / Zuid-Holland",
+    "language": "nl-NL",
+    "searchIntent": "Welke gegevens geef je door als een eigen dj zijn apparatuur wil meenemen naar een Tourgo-partybus, en wie bevestigt de aansluiting en test?",
+    "status": "source-written",
+    "published": false,
+    "title": "Eigen dj-apparatuur mee in de partybus? Dit stem je af met Tourgo",
+    "url": "https://www.partybusnederland.nl/kennisbank/tourgo-eigen-dj-apparatuur-partybus/",
+    "photoSource": "/images/partners/tourgo-partybussen/tourgo-partybussen-exclusive-detail.webp",
+    "photoGenerated": false,
+    "photoApproval": "Toegestane bestaande Tourgo-partnerfoto; visueel gecontroleerd op 9 december. Foto van interieur zonder opstelling of toegewezen voertuig.",
+    "sources": [
+      "https://www.tourgo.nl/waarom-tourgo/",
+      "https://www.tourgo.nl/",
+      "src/data/partners/tourgoPartybussen.ts",
+      "src/data/kennisbank/articles/afspeellijst.ts",
+      "src/data/kennisbank/registry.ts",
+      "src/data/gidsen/content/index.ts",
+      "src/pages/provincies/zuid-holland/index.astro",
+      "https://www.partybusnederland.nl/kennisbank/"
+    ],
+    "sourcesCheckedAt": "2026-12-09T04:06:54.114438+04:00",
+    "overlapReview": "Existing playlist guide handles the music source, song order and contact. General rental/guide pages only mention DJ equipment as a possibility. New article addresses exact hardware and roles, what to confirm for the specific bus, handover, a permitted pre-departure test and a fallback if the gear cannot be used. No equipment, connector, electricity supply or on-board operation promised.",
+    "priorPublicationCheck": {
+      "main": "0d8ff83c1c9d73729cf0a7b297b9658ad6c8596e",
+      "previousProduction": "2d48768f-7a8e-4c12-b1bd-77ab03328214 completed/success",
+      "actions": 0,
+      "openPRs": 0,
+      "previousCentralRun": "9 december 03:00 afgerond; geen Partybus-mutatie"
+    }
   }
 ]

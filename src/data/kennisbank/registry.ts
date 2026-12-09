@@ -1,3 +1,4 @@
+import { tourgoDjApparatuur } from './articles/tourgoDjApparatuur';
 import { brandingBrief } from './articles/brandingBrief';
 import { aanwezigheid } from './articles/aanwezigheid';
 import { evenementAfgelast } from './articles/evenementAfgelast';
@@ -34,6 +35,7 @@ import { samenwerkingTourgoZuidHolland } from './articles/samenwerkingTourgoZuid
 
 /** Registry for Star Local pSEO Suite — kennisbank master articles. */
 export const kennisbankArticles: readonly KennisbankArticle[] = [
+  tourgoDjApparatuur,
   brandingBrief,
   aanwezigheid,
   evenementAfgelast,

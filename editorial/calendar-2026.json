@@ -729,12 +729,15 @@
       "scheduledAt": "2026-12-09T04:00:00+04:00",
       "timezone": "Asia/Dubai",
       "type": "Tourgo Partybussen / Zuid-Holland",
-      "status": "planned",
+      "status": "source-written",
       "published": false,
       "previousType": "Party Bussen Westland / Utrecht en Amsterdam afwisselend",
       "scheduleActive": true,
       "typeBeforeQualityReview": "Party Bussen Westland / Utrecht",
-      "rotationReviewAt": "2026-12-07T04:01:34.023561+04:00"
+      "rotationReviewAt": "2026-12-07T04:01:34.023561+04:00",
+      "title": "Eigen dj-apparatuur mee in de partybus? Dit stem je af met Tourgo",
+      "url": "https://www.partybusnederland.nl/kennisbank/tourgo-eigen-dj-apparatuur-partybus/",
+      "datePublished": "2026-12-09T04:06:54.114438+04:00"
     },
     {
       "slotId": "www.partybusnederland.nl|2026-12-10|1",
