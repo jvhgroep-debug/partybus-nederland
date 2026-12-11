@@ -984,8 +984,8 @@
     "type": "Party Bussen Westland / Utrecht",
     "language": "nl-NL",
     "searchIntent": "Hoe vraag je bij Party Bussen Westland een partybus voor de heenrit en een touringcar voor de terugrit aan, en hoe controleer je welke ritdelen in het voorstel zitten?",
-    "status": "source-written",
-    "published": false,
+    "status": "public-verified",
+    "published": true,
     "title": "Partybus heen, touringcar terug: hoe vraag je beide ritten aan?",
     "slug": "partybus-heen-touringcar-terug-utrecht",
     "url": "https://www.partybusnederland.nl/kennisbank/partybus-heen-touringcar-terug-utrecht/",
@@ -1011,6 +1011,24 @@
       "openPRs": 0,
       "previousCentralRun": "33910cf3-9c50-8320-8584-4a35c81d23da completed",
       "checkedAt": "2026-12-11T04:02:55.223443+04:00"
+    },
+    "contentCommit": "3316afe8c693133334c45d69bed6105c061e862e",
+    "productionCommit": "690c288d550da69e01c7ac24065d2ad44a64a629",
+    "deploymentId": "b9404a5b-2410-4522-8f9e-1410851c7023",
+    "publicVerifiedAt": "2026-12-11T04:06:06.839911+04:00",
+    "previewDeploymentId": "54c49765-4b9a-4c6b-8737-f8d0a121aacb",
+    "pullRequest": 62,
+    "deploymentStatus": "completed/success",
+    "verification": {
+      "article": "https://www.partybusnederland.nl/kennisbank/partybus-heen-touringcar-terug-utrecht/",
+      "photo": "https://www.partybusnederland.nl/images/blog/westland-bus-vertrektijd.jpeg",
+      "overview": "https://www.partybusnederland.nl/kennisbank/",
+      "context": "https://www.partybusnederland.nl/provincies/utrecht/",
+      "sitemap": "https://www.partybusnederland.nl/sitemap.xml",
+      "checks": [
+        "Production build and canonical, SEO, partner route, public photo, overview, context and parsed XML verified",
+        "Forms and WhatsApp tested with mocks only"
+      ]
     }
   }
 ]

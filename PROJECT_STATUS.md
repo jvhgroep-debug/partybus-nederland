@@ -1,3 +1,9 @@
+# 11 december 2026 — Utrechtse aanvraaggids publiek gecontroleerd
+
+[Partybus heen, touringcar terug: hoe vraag je beide ritten aan?](https://www.partybusnederland.nl/kennisbank/partybus-heen-touringcar-terug-utrecht/) legt uit hoe één aanvraag twee voertuigtypen kan beschrijven en hoe je het voorstel per ritdeel controleert.
+
+Origineel slot `www.partybusnederland.nl|2026-12-11|1`, publicatiedatum `2026-12-11T04:02:33.554039+04:00`, publiek geverifieerd op `2026-12-11T04:06:06.839911+04:00`. Broncommit `3316afe8c693133334c45d69bed6105c061e862e`, PR #62, productiecommit `690c288d550da69e01c7ac24065d2ad44a64a629`, Cloudflare Pages `b9404a5b-2410-4522-8f9e-1410851c7023` geslaagd. Build (610 pagina’s) en gesimuleerde offerte- en WhatsApp-tests geslaagd. Artikel, partnerfoto, overzicht, Utrechtse context en XML-sitemap gecontroleerd op het echte domein. Geen aanvraag of bericht verstuurd.
+
 # 9 december 2026 — Tourgo-artikel publiek gecontroleerd
 
 **Eigen dj-apparatuur mee in de partybus? Dit stem je af met Tourgo**
