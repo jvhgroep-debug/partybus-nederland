@@ -763,12 +763,19 @@
       "scheduledAt": "2026-12-11T04:00:00+04:00",
       "timezone": "Asia/Dubai",
       "type": "Party Bussen Westland / Utrecht",
-      "status": "planned",
+      "status": "source-written",
       "published": false,
       "previousType": "Algemeen",
       "scheduleActive": true,
       "typeBeforeQualityReview": "StarTransfer / Zeeland",
-      "rotationReviewAt": "2026-12-07T04:01:34.023561+04:00"
+      "rotationReviewAt": "2026-12-07T04:01:34.023561+04:00",
+      "title": "Partybus heen, touringcar terug: hoe vraag je beide ritten aan?",
+      "slug": "partybus-heen-touringcar-terug-utrecht",
+      "url": "https://www.partybusnederland.nl/kennisbank/partybus-heen-touringcar-terug-utrecht/",
+      "publishAt": "2026-12-11T04:00:00+04:00",
+      "datePublished": "2026-12-11T04:02:33.554039+04:00",
+      "searchIntent": "Hoe vraag je bij Party Bussen Westland een partybus voor de heenrit en een touringcar voor de terugrit aan, en hoe controleer je welke ritdelen in het voorstel zitten?",
+      "photoSource": "/images/blog/westland-bus-vertrektijd.jpeg"
     },
     {
       "slotId": "www.partybusnederland.nl|2026-12-14|1",
