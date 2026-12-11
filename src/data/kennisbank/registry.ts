@@ -1,3 +1,4 @@
+import { westlandHeenTerugVoertuig } from './articles/westlandHeenTerugVoertuig';
 import { tourgoDjApparatuur } from './articles/tourgoDjApparatuur';
 import { brandingBrief } from './articles/brandingBrief';
 import { aanwezigheid } from './articles/aanwezigheid';
@@ -35,6 +36,7 @@ import { samenwerkingTourgoZuidHolland } from './articles/samenwerkingTourgoZuid
 
 /** Registry for Star Local pSEO Suite — kennisbank master articles. */
 export const kennisbankArticles: readonly KennisbankArticle[] = [
+  westlandHeenTerugVoertuig,
   tourgoDjApparatuur,
   brandingBrief,
   aanwezigheid,
