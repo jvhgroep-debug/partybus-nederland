@@ -758,3 +758,10 @@ https://www.partybusnederland.nl/kennisbank/bedrijfslogo-vip-bus-ontwerpvoorstel
 Content 893eea04087bf09c0b801416319f65ecb5a5fc98; PR55; production 01439f6f4f8c8d432dd52d436199b30d0058c28e; Cloudflare e4fecca7-a829-4446-97a1-781d585fb5ed completed/success. Actual article: oneH1,selfcanonical,unique title/meta,Article actualdate and OG; Both approved photo occurrences loaded1920x1280,no caption; Knowledgehub,Brabant context and actual sitemap contain article URL; Existing Prestige questions opened/closed:31629041798,Noord-Brabant,source and correct quote query; nothing sent; npmci/build607pages,SEO,internal links/assets,four-partner WhatsApp/completequote mocked tests pass; 606existing title/H1/canonicals and15cancelled positions retained; Legacy broad audit findings outside new article remain documented; no unrelated scope change. Metadata-only [skip ci], no second deployment.
 
 Other sites: fresh native versions Deals172,WebsiteAPK12,Captain34,AJ28,Thisavi17 unchanged since completed03run and fresh01calendar/source reconciliation. Fresh GitHub StarLocal/Tropicana/SuperPasta/Aurora calendars have no older open slots. StarLocal49cancelled and Partybus15cancelled retained; next Partybus4DecemberTourgo, no extra article or task. Excluded Taxi/Loodgieter/Schoon untouched; central task remains active.
+
+
+## 14 december 2026 — StarTransfer pendelritten
+
+Pendelbus voor een evenement: hoe maak je een rittenoverzicht?
+https://www.partybusnederland.nl/kennisbank/pendelbus-evenement-zeeland-ritschema-aanvragen/
+Origineel 04:00 Dubai; werkelijke datum 2026-12-14T04:03:41.051818+04:00. Bron StarTransfer offerteformulier, eigen pendelbusoptie, huidige kennisbank en Zeeuwse landingspagina vergeleken. Nieuwe concrete ritrondeverdeling en bevestigingsvragen, geen capaciteit of interval beloofd. Goedgekeurde partnerfoto. Source-written, publicatie en livecontrole afzonderlijk.

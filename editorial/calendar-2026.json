@@ -788,12 +788,19 @@
       "scheduledAt": "2026-12-14T04:00:00+04:00",
       "timezone": "Asia/Dubai",
       "type": "StarTransfer / Zeeland",
-      "status": "planned",
+      "status": "source-written",
       "published": false,
       "previousType": "Prestige Coach Service / Noord-Brabant",
       "scheduleActive": true,
       "typeBeforeQualityReview": "Algemeen",
-      "rotationReviewAt": "2026-12-07T04:01:34.023561+04:00"
+      "rotationReviewAt": "2026-12-07T04:01:34.023561+04:00",
+      "title": "Pendelbus voor een evenement: hoe maak je een rittenoverzicht?",
+      "slug": "pendelbus-evenement-zeeland-ritschema-aanvragen",
+      "url": "https://www.partybusnederland.nl/kennisbank/pendelbus-evenement-zeeland-ritschema-aanvragen/",
+      "publishAt": "2026-12-14T04:00:00+04:00",
+      "datePublished": "2026-12-14T04:03:41.051818+04:00",
+      "photoSource": "/images/partners/startransfer/partybus-buiten.webp",
+      "searchIntent": "Hoe vraag ik meerdere pendelritten tussen dezelfde evenementlocaties aan en hoe verdeel ik de reizigers per ronde?"
     },
     {
       "slotId": "www.partybusnederland.nl|2026-12-15|1",
