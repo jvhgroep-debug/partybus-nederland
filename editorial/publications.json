@@ -1030,5 +1030,43 @@
         "Forms and WhatsApp tested with mocks only"
       ]
     }
+  },
+  {
+    "website": "www.partybusnederland.nl",
+    "slotId": "www.partybusnederland.nl|2026-12-14|1",
+    "originalScheduledAt": "2026-12-14T04:00:00+04:00",
+    "publishAt": "2026-12-14T04:00:00+04:00",
+    "datePublished": "2026-12-14T04:03:41.051818+04:00",
+    "type": "StarTransfer / Zeeland",
+    "language": "nl-NL",
+    "searchIntent": "Hoe vraag ik meerdere pendelritten tussen dezelfde evenementlocaties aan en hoe verdeel ik de reizigers per ronde?",
+    "status": "source-written",
+    "published": false,
+    "title": "Pendelbus voor een evenement: hoe maak je een rittenoverzicht?",
+    "slug": "pendelbus-evenement-zeeland-ritschema-aanvragen",
+    "url": "https://www.partybusnederland.nl/kennisbank/pendelbus-evenement-zeeland-ritschema-aanvragen/",
+    "photoSource": "/images/partners/startransfer/partybus-buiten.webp",
+    "photoGenerated": false,
+    "photoApproval": "Bestaande toegestane StarTransfer-partnerfoto, visueel gecontroleerd 14 december; voorbeeld uit galerij, geen toegezegd pendelvoertuig.",
+    "sources": [
+      "https://startransfer.nl/offerte/",
+      "https://startransfer.nl/mogelijkheden/",
+      "src/data/partners/starTransfer.ts",
+      "src/components/startransfer/RegionPage.astro",
+      "src/data/kennisbank/articles/wachtenZeeland.ts",
+      "src/data/kennisbank/articles/rondritAmsterdam.ts",
+      "src/data/kennisbank/articles/tweeBussen.ts",
+      "https://www.partybusnederland.nl/kennisbank/"
+    ],
+    "sourcesCheckedAt": "2026-12-14T04:03:41.051818+04:00",
+    "overlapReview": "Bestaande gidsen behandelen wachten tussen heen- en terugrit, rondrit, meerdere opstapplaatsen en twee bussen. Nieuw: herhaalde heen-en-weerbeweging tussen twee locaties, aantallen per ritronde versus totaal, bevestigde tijdvakken en afstemming als een ronde vol raakt. StarTransfer eigen offerteformulier noemt pendelbus uitdrukkelijk; geen voertuigcapaciteit, frequentie of beschikbaarheid gegarandeerd.",
+    "priorPublicationCheck": {
+      "main": "db2a80b35296c8ba592c85184d1a774064b43613",
+      "previousProduction": "b9404a5b-2410-4522-8f9e-1410851c7023 completed/success via GitHub check-runs",
+      "actions": 0,
+      "openPRs": 0,
+      "previousCentralRun": "14 december 03:00 afgerond; geen verschuldigde posities",
+      "checkedAt": "2026-12-14T04:03:41.051818+04:00"
+    }
   }
 ]
