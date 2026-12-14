@@ -1,3 +1,7 @@
+# 15 december 2026 — Daisycon-verificatie homepage
+
+Door Johan aangeleverde Daisycon-meta-tag toegevoegd uitsluitend in de homepage-head (`isHome`). PR #64, broncommit `5435b9b49fd15e2d8d6ad66083e31765d2c4f1d7`, productiecommit `ddb90e11cf7d27812103fc4fbe01b4d748545ef6`. Preview `a95eb445-2d4c-4492-99b6-3e13512bbabd` en productie `a599c082-7f3c-46c4-99d1-d18276829e3a` completed/success. Build 611 pagina’s geslaagd; exact één correcte tag in homepage-head, afwezig op geteste stadspagina. Na publicatie correcte tag op https://www.partybusnederland.nl/ via HTTP bevestigd. Daisycon-accountvalidatie zelf niet uitgevoerd; gebruiker kan ‘Verifieer media’ kiezen. Geen formulieren/partnerroutes/blogplanning gewijzigd, geen berichten verstuurd.
+
 # 11 december 2026 — Utrechtse aanvraaggids publiek gecontroleerd
 
 [Partybus heen, touringcar terug: hoe vraag je beide ritten aan?](https://www.partybusnederland.nl/kennisbank/partybus-heen-touringcar-terug-utrecht/) legt uit hoe één aanvraag twee voertuigtypen kan beschrijven en hoe je het voorstel per ritdeel controleert.
