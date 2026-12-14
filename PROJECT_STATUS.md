@@ -765,3 +765,5 @@ Other sites: fresh native versions Deals172,WebsiteAPK12,Captain34,AJ28,Thisavi1
 Pendelbus voor een evenement: hoe maak je een rittenoverzicht?
 https://www.partybusnederland.nl/kennisbank/pendelbus-evenement-zeeland-ritschema-aanvragen/
 Origineel 04:00 Dubai; werkelijke datum 2026-12-14T04:03:41.051818+04:00. Bron StarTransfer offerteformulier, eigen pendelbusoptie, huidige kennisbank en Zeeuwse landingspagina vergeleken. Nieuwe concrete ritrondeverdeling en bevestigingsvragen, geen capaciteit of interval beloofd. Goedgekeurde partnerfoto. Source-written, publicatie en livecontrole afzonderlijk.
+
+Public-verified 2026-12-14T04:07:13.864933+04:00; PR63, content f6cbd2890cfe9c03d758a2144a4eaa512653526e, production b4cc2db5e64f9c368bafa82150798d10e749cedb, Cloudflare d57c14cb-a4af-41db-a87e-e69fcae43637 success. Live article, loaded partnerphoto, SEO, quote route and number, knowledge hub, Zeeland context and XML sitemap verified. Build 611 pages and SEO/link/assets/partner quote mocks passed. No messages sent. Metadata checkpoint only.
