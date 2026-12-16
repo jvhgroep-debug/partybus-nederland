@@ -1076,5 +1076,39 @@
     "publicVerifiedAt": "2026-12-14T04:07:13.864933+04:00",
     "deploymentStatus": "completed/success",
     "verification": "Cloudflare preview/production succeeded. Real article one H1, title/meta/canonical, Article actual date, two loaded 1600px partner photo occurrences, StarTransfer 31684002350 and regional quote source verified; knowledge hub, Zeeland and XML sitemap all show article. 611-page build, SEO, link/assets and mocked partner routes/quote passed. No messages sent."
+  },
+  {
+    "website": "www.partybusnederland.nl",
+    "slotId": "www.partybusnederland.nl|2026-12-16|1",
+    "originalScheduledAt": "2026-12-16T04:00:00+04:00",
+    "publishAt": "2026-12-16T04:00:00+04:00",
+    "datePublished": "2026-12-16T04:00:00.491359+04:00",
+    "type": "Algemeen",
+    "language": "nl-NL",
+    "searchIntent": "Hoe vraag je vervoer aan als je evenement op één van twee mogelijke datums plaatsvindt?",
+    "status": "source-written",
+    "published": false,
+    "title": "Nog twee mogelijke datums? Zo vraag je een partybusofferte aan",
+    "slug": "partybus-offerte-twee-mogelijke-datums",
+    "url": "https://www.partybusnederland.nl/kennisbank/partybus-offerte-twee-mogelijke-datums/",
+    "photoSource": "/images/partners/prestige-coach-service/prestige-coach-service-hero.webp",
+    "photoGenerated": false,
+    "photoApproval": "Eigen bestaande Prestige-partnerfoto, toestemming Johan 30 oktober. Algemene illustratie, geen toegewezen bus.",
+    "sources": [
+      "src/data/kennisbank/articles/vertrekadressen.ts",
+      "src/data/kennisbank/articles/dubbeleAanvraag.ts",
+      "src/data/kennisbank/articles/nachtDatum.ts",
+      "src/data/kennisbank/articles/partybusHurenCompleteGids.ts",
+      "https://www.partybusnederland.nl/gratis-partybus-offertes-aanvragen/"
+    ],
+    "overlapReview": "The two-address guide compares pickup geography; the duplicate request guide handles a request already sent via two channels; the midnight guide distinguishes dates for outbound and return. This guide clarifies one intended booking, two mutually exclusive dates, differences per date, and what to confirm before telling guests. No hold, availability or price promised.",
+    "priorPublicationCheck": {
+      "main": "05242fdb760f36bbe2c0ad5ff405418777c32522",
+      "previousProduction": "ddb90e11cf7d27812103fc4fbe01b4d748545ef6",
+      "cloudflare": "a599c082-7f3c-46c4-99d1-d18276829e3a completed/success via GitHub check run",
+      "openPRs": 0,
+      "activeActions": 0,
+      "checkedAt": "2026-12-16T04:00:00.491359+04:00"
+    }
   }
 ]

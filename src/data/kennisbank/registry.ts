@@ -1,3 +1,4 @@
+import { datumOpties } from './articles/datumOpties';
 import { pendelritZeeland } from './articles/pendelritZeeland';
 import { westlandHeenTerugVoertuig } from './articles/westlandHeenTerugVoertuig';
 import { tourgoDjApparatuur } from './articles/tourgoDjApparatuur';
@@ -37,6 +38,7 @@ import { samenwerkingTourgoZuidHolland } from './articles/samenwerkingTourgoZuid
 
 /** Registry for Star Local pSEO Suite — kennisbank master articles. */
 export const kennisbankArticles: readonly KennisbankArticle[] = [
+  datumOpties,
   pendelritZeeland,
   westlandHeenTerugVoertuig,
   tourgoDjApparatuur,
