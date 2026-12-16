@@ -1,3 +1,20 @@
+# 16 december 2026 — Partybus aanvragen met twee mogelijke datums
+
+[Nog twee mogelijke datums? Zo vraag je een partybusofferte aan](https://www.partybusnederland.nl/kennisbank/partybus-offerte-twee-mogelijke-datums/) is public-verified. Originele positie behouden. PR #65. Bronregistratie zonder tweede uitrol.
+
+{
+  "status": "public-verified",
+  "published": true,
+  "contentCommit": "dd5090ecd7d71620b21b06ad6380cbeb602c7fde",
+  "productionCommit": "cb324954f41840a6516660c94b3c40976021a01d",
+  "deploymentId": "e2cd8c75-81c3-4bbe-9b86-247070a7134f",
+  "previewDeploymentId": "cce00ad6-1bf7-4a39-8a7f-7a33a68e62b1",
+  "deploymentStatus": "completed/success",
+  "pullRequest": 65,
+  "publicVerifiedAt": "2026-12-16T04:02:49+04:00",
+  "verification": "Cloudflare preview and production succeeded. Real article H1, metadata, canonical, Article date, image/OG, homepage context and existing verification tag, knowledge hub, XML sitemap and existing form/WhatsApp verified. Build 612 pages and mocked tests passed; no real requests sent."
+}
+
 # 15 december 2026 — Daisycon-verificatie homepage
 
 Door Johan aangeleverde Daisycon-meta-tag toegevoegd uitsluitend in de homepage-head (`isHome`). PR #64, broncommit `5435b9b49fd15e2d8d6ad66083e31765d2c4f1d7`, productiecommit `ddb90e11cf7d27812103fc4fbe01b4d748545ef6`. Preview `a95eb445-2d4c-4492-99b6-3e13512bbabd` en productie `a599c082-7f3c-46c4-99d1-d18276829e3a` completed/success. Build 611 pagina’s geslaagd; exact één correcte tag in homepage-head, afwezig op geteste stadspagina. Na publicatie correcte tag op https://www.partybusnederland.nl/ via HTTP bevestigd. Daisycon-accountvalidatie zelf niet uitgevoerd; gebruiker kan ‘Verifieer media’ kiezen. Geen formulieren/partnerroutes/blogplanning gewijzigd, geen berichten verstuurd.

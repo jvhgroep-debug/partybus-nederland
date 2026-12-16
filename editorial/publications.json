@@ -1086,8 +1086,8 @@
     "type": "Algemeen",
     "language": "nl-NL",
     "searchIntent": "Hoe vraag je vervoer aan als je evenement op één van twee mogelijke datums plaatsvindt?",
-    "status": "source-written",
-    "published": false,
+    "status": "public-verified",
+    "published": true,
     "title": "Nog twee mogelijke datums? Zo vraag je een partybusofferte aan",
     "slug": "partybus-offerte-twee-mogelijke-datums",
     "url": "https://www.partybusnederland.nl/kennisbank/partybus-offerte-twee-mogelijke-datums/",
@@ -1109,6 +1109,14 @@
       "openPRs": 0,
       "activeActions": 0,
       "checkedAt": "2026-12-16T04:00:00.491359+04:00"
-    }
+    },
+    "contentCommit": "dd5090ecd7d71620b21b06ad6380cbeb602c7fde",
+    "productionCommit": "cb324954f41840a6516660c94b3c40976021a01d",
+    "deploymentId": "e2cd8c75-81c3-4bbe-9b86-247070a7134f",
+    "previewDeploymentId": "cce00ad6-1bf7-4a39-8a7f-7a33a68e62b1",
+    "deploymentStatus": "completed/success",
+    "pullRequest": 65,
+    "publicVerifiedAt": "2026-12-16T04:02:49+04:00",
+    "verification": "Cloudflare preview and production succeeded. Real article H1, metadata, canonical, Article date, image/OG, homepage context and existing verification tag, knowledge hub, XML sitemap and existing form/WhatsApp verified. Build 612 pages and mocked tests passed; no real requests sent."
   }
 ]
