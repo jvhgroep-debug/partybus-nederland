@@ -788,3 +788,10 @@ https://www.partybusnederland.nl/kennisbank/pendelbus-evenement-zeeland-ritschem
 Origineel 04:00 Dubai; werkelijke datum 2026-12-14T04:03:41.051818+04:00. Bron StarTransfer offerteformulier, eigen pendelbusoptie, huidige kennisbank en Zeeuwse landingspagina vergeleken. Nieuwe concrete ritrondeverdeling en bevestigingsvragen, geen capaciteit of interval beloofd. Goedgekeurde partnerfoto. Source-written, publicatie en livecontrole afzonderlijk.
 
 Public-verified 2026-12-14T04:07:13.864933+04:00; PR63, content f6cbd2890cfe9c03d758a2144a4eaa512653526e, production b4cc2db5e64f9c368bafa82150798d10e749cedb, Cloudflare d57c14cb-a4af-41db-a87e-e69fcae43637 success. Live article, loaded partnerphoto, SEO, quote route and number, knowledge hub, Zeeland context and XML sitemap verified. Build 611 pages and SEO/link/assets/partner quote mocks passed. No messages sent. Metadata checkpoint only.
+
+
+## 18 december 2026 — Prestige en een treinaansluiting
+
+Met de partybus naar het station: hoe plan je de laatste trein?
+https://www.partybusnederland.nl/kennisbank/partybus-naar-station-laatste-trein-aansluiting/
+Origineel 04:00 Dubai, bron aangemaakt 2026-12-18T04:12:25.933615+04:00. Nieuwe vraag over terugrekenen vanaf de laatste bruikbare trein, afzetplek en terugvaloptie. NS-reisplanner en bestaande Brabantse partnerroute bevestigd; bestaand retouradvies en festivalgids vergeleken. Goedgekeurde partnerfoto; geen tijden, busplek of aansluiting gegarandeerd. Bron geschreven, wacht op publicatie en domeincontrole.
