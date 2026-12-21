@@ -2,7 +2,7 @@
 
 [Karaoke in de Tourgo-partybus: hoe bereid je een korte zangronde voor?](https://www.partybusnederland.nl/kennisbank/karaoke-partybus-tourgo-voorbereiden/)
 
-Originele positie 04:00 Dubai; inhoud vastgelegd om 2026-12-21T04:00:32.100542+04:00. Tourgo bevestigt het karaokeaanbod; de gids behandelt vrijwillige zangbeurten, keuze van nummers en een afgebakend zangblok. Aanbod/kennisbank en Zuid-Hollandse context vergeleken. Bestaande toegestane Tourgo-foto. Bron geschreven; publicatie en domeincontrole nog afzonderlijk te registreren.
+Originele positie 04:00 Dubai; inhoud vastgelegd om 2026-12-21T04:00:32.100542+04:00. Tourgo bevestigt het karaokeaanbod; de gids behandelt vrijwillige zangbeurten, keuze van nummers en een afgebakend zangblok. Aanbod/kennisbank en Zuid-Hollandse context vergeleken. Bestaande toegestane Tourgo-foto. Live geverifieerd op 2026-12-21T04:04:03.797067+04:00. PR #67; broncommit `6cdfc2c82e76bdf1408467905463e80c69645e7a`, productiecommit `4c60fdfd0df7c23b900077576e33ac8d2caec54c`, Cloudflare-productiedeployment `a6343999-af1a-4887-a7fb-85df55e0d267`. Cloudflare preview en productie geslaagd. Werkelijke artikel-URL, zichtbare H1, unieke SEO, canonical, Article-datum, WebP/OG, kennisbank, provinciale context, sitemap en bestaande Tourgo-contactroute gecontroleerd. 614-pagina build; SEO, links en gesimuleerde contacttests geslaagd. Geen berichten of aanvragen verstuurd. Alleen bronregistratie, geen tweede deployment.
 
 # 16 december 2026 — Partybus aanvragen met twee mogelijke datums
 
