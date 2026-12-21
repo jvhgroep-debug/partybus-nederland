@@ -1,3 +1,4 @@
+import { tourgoKaraoke } from './articles/tourgoKaraoke';
 import { treinAansluitingBrabant } from './articles/treinAansluitingBrabant';
 import { datumOpties } from './articles/datumOpties';
 import { pendelritZeeland } from './articles/pendelritZeeland';
@@ -39,6 +40,7 @@ import { samenwerkingTourgoZuidHolland } from './articles/samenwerkingTourgoZuid
 
 /** Registry for Star Local pSEO Suite — kennisbank master articles. */
 export const kennisbankArticles: readonly KennisbankArticle[] = [
+  tourgoKaraoke,
   treinAansluitingBrabant,
   datumOpties,
   pendelritZeeland,

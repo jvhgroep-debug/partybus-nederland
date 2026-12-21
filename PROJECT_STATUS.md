@@ -1,3 +1,9 @@
+# 21 december 2026 — Tourgo: karaoke voorbereiden
+
+[Karaoke in de Tourgo-partybus: hoe bereid je een korte zangronde voor?](https://www.partybusnederland.nl/kennisbank/karaoke-partybus-tourgo-voorbereiden/)
+
+Originele positie 04:00 Dubai; inhoud vastgelegd om 2026-12-21T04:00:32.100542+04:00. Tourgo bevestigt het karaokeaanbod; de gids behandelt vrijwillige zangbeurten, keuze van nummers en een afgebakend zangblok. Aanbod/kennisbank en Zuid-Hollandse context vergeleken. Bestaande toegestane Tourgo-foto. Bron geschreven; publicatie en domeincontrole nog afzonderlijk te registreren.
+
 # 16 december 2026 — Partybus aanvragen met twee mogelijke datums
 
 [Nog twee mogelijke datums? Zo vraag je een partybusofferte aan](https://www.partybusnederland.nl/kennisbank/partybus-offerte-twee-mogelijke-datums/) is public-verified. Originele positie behouden. PR #65. Bronregistratie zonder tweede uitrol.
