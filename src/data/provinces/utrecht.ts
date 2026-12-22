@@ -113,12 +113,12 @@ export const utrechtProvince = {
 	slug: 'utrecht',
 	path: '/provincies/utrecht/',
 	canonical: 'https://www.partybusnederland.nl/provincies/utrecht/',
-	title: 'Partybus huren provincie Utrecht | Feestbus & offerte',
+	title: 'Partybus huren in provincie Utrecht | Feestbus offerte',
 	metaDescription:
-		'Partybus of feestbus huren in de provincie Utrecht? Plan vertrek, extra stops en terugrit met Party Bussen Westland. Vraag via WhatsApp een passende ritofferte.',
+		'Partybus of feestbus huren in provincie Utrecht? Plan de rit vanuit Utrecht, Amersfoort of Woerden. Vraag Party Bussen Westland om een vrijblijvende offerte.',
 	h1: 'Partybus huren in de provincie Utrecht',
 	eyebrow: 'Utrecht',
-	lead: 'Een feestbus voor jullie groep uit Amersfoort, Zeist, Woerden of een andere Utrechtse gemeente? Bespreek vertrekadres, bestemming en terugrit met Party Bussen Westland. Via WhatsApp vraag je een voorstel voor de complete rit aan.',
+	lead: 'Een partybus of feestbus huren voor jullie groep uit Utrecht, Amersfoort, Zeist, Woerden of een andere gemeente? Bespreek vertrekadres, bestemming en terugrit met Party Bussen Westland. Via WhatsApp vraag je een voorstel voor de complete rit aan.',
 	heroImage: '/images/partners/party-bussen-westland/party-bussen-westland-hero.webp',
 	heroImageAlt: 'Partybus van Party Bussen Westland',
 	sections: {
