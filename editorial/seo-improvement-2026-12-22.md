@@ -1,3 +1,6 @@
 # 22 december 2026 — SEO provincies Utrecht en Zuid-Holland
 
 Bronbasis 705083dd0371239dacc8ac0d172739ed52b901a0. Provincies al inhoudelijk uitgebreid. Gericht verbeterde snippets, vertrekplaats-intentie, eerste zichtbare kop/leesvolgorde Zuid-Holland (hero vóór festivalblok) en contextlinks naar stadspagina's Utrecht, Rotterdam en Den Haag. Canonicals, routes, formulieren, partnercontact en blogs behouden. Build 614 pagina’s; SEO, links/assets, gesimuleerde offerte en WhatsApp-tests geslaagd. Geen echte berichten of testaanvragen. Status: gecontroleerde bronwijziging, publicatie nog te verifiëren.
+
+## Productie en verificatie
+PR #68, branchcommit d3a2c0451a200d5b7bb8c1020b8a5517446c1969; main-commit 69e88fac324a16587ec1fdb71f19710f3d14ff36. Cloudflare preview 581e6234-4aeb-465d-8a63-2feb0d4e3776 success; productie 48afd179-270b-4725-b252-6113d2a9a37d completed/success 2026-12-22T07:28:08Z. Live controle op www.partybusnederland.nl homepage, /provincies/utrecht/, /provincies/zuid-holland/ en sitemap.xml: HTTP 403/503 vanuit uitvoeromgeving; webcrawler geeft nog oude versie. Productiedeployment bevestigd, publiek HTML en sitemap nog niet public-verified. Eerst hercontroleren volgende uitvoering, geen dubbele uitrol. Geen echte testaanvragen; geen GSC-detaildata beschikbaar in bestaand weekoverzicht.
