@@ -1,0 +1,3 @@
+# 22 december 2026 — SEO provincies Utrecht en Zuid-Holland
+
+Bronbasis 705083dd0371239dacc8ac0d172739ed52b901a0. Provincies al inhoudelijk uitgebreid. Gericht verbeterde snippets, vertrekplaats-intentie, eerste zichtbare kop/leesvolgorde Zuid-Holland (hero vóór festivalblok) en contextlinks naar stadspagina's Utrecht, Rotterdam en Den Haag. Canonicals, routes, formulieren, partnercontact en blogs behouden. Build 614 pagina’s; SEO, links/assets, gesimuleerde offerte en WhatsApp-tests geslaagd. Geen echte berichten of testaanvragen. Status: gecontroleerde bronwijziging, publicatie nog te verifiëren.

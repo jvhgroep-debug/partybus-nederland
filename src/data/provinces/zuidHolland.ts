@@ -224,12 +224,12 @@ export const zuidHollandProvince = {
 	slug: 'zuid-holland',
 	path: '/provincies/zuid-holland/',
 	canonical: 'https://www.partybusnederland.nl/provincies/zuid-holland/',
-	title: 'Partybus huren in Zuid-Holland | Tourgo Partybussen',
+	title: 'Partybus huren Zuid-Holland | Tourgo & ritofferte',
 	metaDescription:
-		'Partybus huren in Zuid-Holland via Tourgo Partybussen. Bekijk 50 gemeenten en vraag rechtstreeks naar beschikbaarheid, groepsvervoer en een offerte.',
+		'Partybus of feestbus huren in Zuid-Holland? Bekijk vertrekplaatsen zoals Rotterdam, Den Haag en Leiden en vraag Tourgo Partybussen om een ritofferte.',
 	h1: 'Partybus huren in Zuid-Holland',
 	eyebrow: 'Zuid-Holland',
-	lead: 'PartybusNederland.nl werkt in Zuid-Holland samen met Tourgo Partybussen. Voor een partybus, groepsvervoer of een vraag over de mogelijkheden neem je rechtstreeks contact op met Tourgo.',
+	lead: 'Huur een partybus of feestbus vanuit Rotterdam, Den Haag, Leiden of een andere Zuid-Hollandse gemeente. Geef jullie vertrekplaats, groepsgrootte en terugrit door aan Tourgo Partybussen voor een passend voorstel.',
 	heroImage: '/images/partners/tourgo-partybussen/tourgo-partybussen-hero.webp',
 	heroImageAlt: 'Tourgo Partybussen partybus voor groepsvervoer in Zuid-Holland',
 	sections: {
