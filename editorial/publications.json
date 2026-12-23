@@ -1118,5 +1118,41 @@
     "pullRequest": 65,
     "publicVerifiedAt": "2026-12-16T04:02:49+04:00",
     "verification": "Cloudflare preview and production succeeded. Real article H1, metadata, canonical, Article date, image/OG, homepage context and existing verification tag, knowledge hub, XML sitemap and existing form/WhatsApp verified. Build 612 pages and mocked tests passed; no real requests sent."
+  },
+  {
+    "website": "www.partybusnederland.nl",
+    "slotId": "www.partybusnederland.nl|2026-12-23|1",
+    "originalScheduledAt": "2026-12-23T04:00:00+04:00",
+    "publishAt": "2026-12-23T04:00:00+04:00",
+    "datePublished": "2026-12-23T04:02:28.540471+04:00",
+    "type": "Party Bussen Westland / Amsterdam",
+    "language": "nl-NL",
+    "title": "Een groepsfoto bij de partybus: hoe voorkom je vertraging?",
+    "slug": "groepsfoto-partybus-voor-vertrek-amsterdam",
+    "url": "https://www.partybusnederland.nl/kennisbank/groepsfoto-partybus-voor-vertrek-amsterdam/",
+    "searchIntent": "Hoe stem ik een groepsfoto met de bus en een fotograaf af zonder de geplande instap en vertrektijd te verschuiven?",
+    "status": "source-written",
+    "published": false,
+    "photoSource": "/images/partners/party-bussen-westland/party-bussen-westland-hero.webp",
+    "photoAlt": "Zijkant van een zwarte partybus van Party Bussen Westland",
+    "photoGenerated": false,
+    "photoApproval": "Bestaande officiële partnergalerij, toestemming Johan 30 oktober 2026; visueel gecontroleerd. Geen beeld van een nagebootste boeking.",
+    "sources": [
+      "https://partybussenwestland.nl/",
+      "https://www.partybusnederland.nl/steden/partybus-huren-amsterdam/",
+      "https://www.partybusnederland.nl/kennisbank/",
+      "src/data/gidsen/content/index.ts",
+      "src/data/kennisbank/articles/rondritAmsterdam.ts",
+      "src/data/kennisbank/articles/aanwezigheid.ts"
+    ],
+    "sourcesCheckedAt": "2026-12-23T04:02:28.540471+04:00",
+    "overlapReview": "De bruiloft- en veiligheidsgids benoemen een stilstaand voertuig en vooraf plannen. De nieuwe uitleg geeft een besluit voor fotograaf en groepscontact: foto met bus of alleen groep, afbreekmoment vóór instappen en alternatief zonder wijziging van de rit. De rondritgids beoordeelt stops als routekeuze; de aanwezigheidsgids behandelt een ontbrekende reiziger, geen fotograaf.",
+    "priorPublicationCheck": {
+      "main": "430fa4adcf332d2fd7043a15778bfae6b5643726",
+      "previousProduction": "48afd179-270b-4725-b252-6113d2a9a37d completed/success",
+      "openPRs": 0,
+      "actionsForMain": 0,
+      "previousRun": "03:00 afgesloten, geen publicatie voor Partybus"
+    }
   }
 ]

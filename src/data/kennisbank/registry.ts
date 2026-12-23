@@ -1,3 +1,4 @@
+import { amsterdamGroepsfoto } from './articles/amsterdamGroepsfoto';
 import { tourgoKaraoke } from './articles/tourgoKaraoke';
 import { treinAansluitingBrabant } from './articles/treinAansluitingBrabant';
 import { datumOpties } from './articles/datumOpties';
@@ -40,6 +41,7 @@ import { samenwerkingTourgoZuidHolland } from './articles/samenwerkingTourgoZuid
 
 /** Registry for Star Local pSEO Suite — kennisbank master articles. */
 export const kennisbankArticles: readonly KennisbankArticle[] = [
+  amsterdamGroepsfoto,
   tourgoKaraoke,
   treinAansluitingBrabant,
   datumOpties,
