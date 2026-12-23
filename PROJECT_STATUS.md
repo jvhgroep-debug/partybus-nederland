@@ -1,6 +1,6 @@
 # 23 december 2026 — groepsfoto vóór vertrek
 
-[Een groepsfoto bij de partybus: hoe voorkom je vertraging?](https://www.partybusnederland.nl/kennisbank/groepsfoto-partybus-voor-vertrek-amsterdam/). Oorspronkelijk slot 04:00 behouden. Bron geschreven om 2026-12-23T04:02:28.540471+04:00; publicatie en controle staan nog open. De gids geeft organisator en fotograaf een uiterste starttijd en plan zonder bus. Goedgekeurde partnerfoto, bestaande Amsterdamse aanvraagroute en partnernummer behouden.
+[Een groepsfoto bij de partybus: hoe voorkom je vertraging?](https://www.partybusnederland.nl/kennisbank/groepsfoto-partybus-voor-vertrek-amsterdam/). Oorspronkelijk slot 04:00 behouden. Bron geschreven om 2026-12-23T04:02:28.540471+04:00; publiek geverifieerd op 2026-12-23T04:06:10.803742+04:00. PR #69, productiecommit ee0462b39b9bef91a91b57f7db46094b963e6d60, Cloudflare 3e5b448c-db72-4d25-acb1-1baa16553ac0 geslaagd. Artikel, foto, SEO, Amsterdamse context, kennisbank, XML-sitemap en bestaande aanvraagroute gecontroleerd. Geen berichten of aanvragen verstuurd. Alleen bronregistratie. De gids geeft organisator en fotograaf een uiterste starttijd en plan zonder bus. Goedgekeurde partnerfoto, bestaande Amsterdamse aanvraagroute en partnernummer behouden.
 
 # 21 december 2026 — Tourgo: karaoke voorbereiden
 

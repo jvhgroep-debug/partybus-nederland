@@ -13,8 +13,8 @@ export const publication = {
   "slug": "groepsfoto-partybus-voor-vertrek-amsterdam",
   "url": "https://www.partybusnederland.nl/kennisbank/groepsfoto-partybus-voor-vertrek-amsterdam/",
   "searchIntent": "Hoe stem ik een groepsfoto met de bus en een fotograaf af zonder de geplande instap en vertrektijd te verschuiven?",
-  "status": "source-written",
-  "published": false,
+  "status": "public-verified",
+  "published": true,
   "photoSource": "/images/partners/party-bussen-westland/party-bussen-westland-hero.webp",
   "photoAlt": "Zijkant van een zwarte partybus van Party Bussen Westland",
   "photoGenerated": false,
@@ -35,7 +35,15 @@ export const publication = {
     "openPRs": 0,
     "actionsForMain": 0,
     "previousRun": "03:00 afgesloten, geen publicatie voor Partybus"
-  }
+  },
+  "sourceCommit": "d7f2758b1521d83cf7309bd11b4a5f459af94396",
+  "productionCommit": "ee0462b39b9bef91a91b57f7db46094b963e6d60",
+  "deploymentId": "3e5b448c-db72-4d25-acb1-1baa16553ac0",
+  "previewDeploymentId": "5936f3ef-d6c1-40b6-8a98-5cd07cf89e36",
+  "pullRequest": 69,
+  "deploymentStatus": "completed/success",
+  "publicVerifiedAt": "2026-12-23T04:06:10.803742+04:00",
+  "verification": "Cloudflare preview and production succeeded. Checked article, H1, canonical, Article date, image and OG, Amsterdam context, knowledge hub, XML sitemap and existing Party Bussen Westland quote and WhatsApp destination on actual domain. Build 615 pages; SEO, internal links and mocked contact checks passed. No messages or requests sent."
 };
 const content = {
   "slug": "groepsfoto-partybus-voor-vertrek-amsterdam",
