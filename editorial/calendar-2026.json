@@ -1088,8 +1088,8 @@
       "scheduledAt": "2026-12-25T04:00:00+04:00",
       "timezone": "Asia/Dubai",
       "type": "StarTransfer / Zeeland",
-      "status": "source-written",
-      "published": false,
+      "status": "public-verified",
+      "published": true,
       "previousType": "Algemeen",
       "scheduleActive": true,
       "typeBeforeQualityReview": "Algemeen",
@@ -1124,7 +1124,15 @@
         "activeActions": 0,
         "previousCentralRun": "25 december: eerdere wachtrij afgesloten, geen ouder werk actief.",
         "checkedAt": "2026-12-25T04:00:08.095547+04:00"
-      }
+      },
+      "contentCommit": "03f21b465a2483607ec65fc347899f6ab3bcb67a",
+      "productionCommit": "7264e55e7f77483914272bb8893deb6fcc642bc0",
+      "deploymentId": "7493f0af-3804-4e7a-aaea-fdf1e4878a08",
+      "previewDeploymentId": "cbb94a4f-bbae-4ee0-b0f4-7f8a60d2aafd",
+      "deploymentStatus": "completed/success",
+      "pullRequest": 71,
+      "publicVerifiedAt": "2026-12-25T04:03:10.633601+04:00",
+      "verification": "Cloudflare preview and production succeeded. Real domain Article date, H1, canonical, image and OG, knowledge hub, Zeeland context, existing quote and WhatsApp destinations, and XML sitemap verified. Build 616 pages and local SEO, links/assets and mocked requests passed; no live requests sent."
     },
     {
       "slotId": "www.partybusnederland.nl|2026-12-28|1",
