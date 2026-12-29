@@ -1218,8 +1218,8 @@
     "type": "Algemeen",
     "language": "nl-NL",
     "searchIntent": "Welke afspraken en open keuzes deel ik met de groep nadat ik een partybusofferte heb ontvangen?",
-    "status": "source-written",
-    "published": false,
+    "status": "public-verified",
+    "published": true,
     "title": "Partybusofferte ontvangen? Zo vat je die samen voor je groep",
     "slug": "partybusofferte-delen-met-de-groep",
     "url": "https://www.partybusnederland.nl/kennisbank/partybusofferte-delen-met-de-groep/",
@@ -1237,6 +1237,12 @@
       "main": "cf5315fcf20b336dd310095db637d364a923f624",
       "checkedAt": "2026-12-29T04:04:35.962181+04:00",
       "previousProduction": "25 december publiek gecontroleerd; geen open PR of actieve pushworkflow voor main. Vorige centrale run afgerond."
-    }
+    },
+    "contentCommit": "95842448012b15d4204c93f83254f1f03ddef24e",
+    "productionCommit": "bc9816f275ea6e72195eddc612cef8d177b81e54",
+    "pullRequest": 72,
+    "publicVerifiedAt": "2026-12-29T04:09:13+04:00",
+    "deploymentStatus": "Cloudflare Pages public article verified; deployment ID unavailable in connector.",
+    "verification": "Real domain article, H1/canonical/date, exact photo, contact route, homepage, knowledge base and XML sitemap checked. Build and mocked form tests passed. No real request."
   }
 ]
