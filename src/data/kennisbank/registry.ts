@@ -1,3 +1,4 @@
+import { offerteDelenGroep } from './articles/offerteDelenGroep';
 import { tweeProgrammadagenZeeland } from './articles/tweeProgrammadagenZeeland';
 import { amsterdamGroepsfoto } from './articles/amsterdamGroepsfoto';
 import { tourgoKaraoke } from './articles/tourgoKaraoke';
@@ -42,6 +43,7 @@ import { samenwerkingTourgoZuidHolland } from './articles/samenwerkingTourgoZuid
 
 /** Registry for Star Local pSEO Suite — kennisbank master articles. */
 export const kennisbankArticles: readonly KennisbankArticle[] = [
+  offerteDelenGroep,
   tweeProgrammadagenZeeland,
   amsterdamGroepsfoto,
   tourgoKaraoke,
