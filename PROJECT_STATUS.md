@@ -824,3 +824,18 @@ Public-verified 2026-12-25T04:03:10.633601+04:00; PR 71, productie 7264e55e7f774
 Partybusofferte ontvangen? Zo vat je die samen voor je groep
 https://www.partybusnederland.nl/kennisbank/partybusofferte-delen-met-de-groep/
 Oorspronkelijk 28 december, op 2026-12-29T04:04:35.962181+04:00 hersteld. Bestaande aanvraagroute en toegestane partnerfoto. Bron geschreven; livecontrole volgt.
+
+Public-verified op 2026-12-29T04:09:13+04:00.
+
+{
+  "status": "public-verified",
+  "published": true,
+  "contentCommit": "95842448012b15d4204c93f83254f1f03ddef24e",
+  "productionCommit": "bc9816f275ea6e72195eddc612cef8d177b81e54",
+  "pullRequest": 72,
+  "publicVerifiedAt": "2026-12-29T04:09:13+04:00",
+  "deploymentStatus": "Cloudflare Pages public article verified; deployment ID unavailable in connector.",
+  "verification": "Real domain article, H1/canonical/date, exact photo, contact route, homepage, knowledge base and XML sitemap checked. Build and mocked form tests passed. No real request."
+}
+
+Alleen bronregistratie.
