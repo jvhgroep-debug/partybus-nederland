@@ -1208,5 +1208,35 @@
     "pullRequest": 71,
     "publicVerifiedAt": "2026-12-25T04:03:10.633601+04:00",
     "verification": "Cloudflare preview and production succeeded. Real domain Article date, H1, canonical, image and OG, knowledge hub, Zeeland context, existing quote and WhatsApp destinations, and XML sitemap verified. Build 616 pages and local SEO, links/assets and mocked requests passed; no live requests sent."
+  },
+  {
+    "website": "www.partybusnederland.nl",
+    "slotId": "www.partybusnederland.nl|2026-12-28|1",
+    "originalScheduledAt": "2026-12-28T04:00:00+04:00",
+    "publishAt": "2026-12-28T04:00:00+04:00",
+    "datePublished": "2026-12-29T04:04:35.962181+04:00",
+    "type": "Algemeen",
+    "language": "nl-NL",
+    "searchIntent": "Welke afspraken en open keuzes deel ik met de groep nadat ik een partybusofferte heb ontvangen?",
+    "status": "source-written",
+    "published": false,
+    "title": "Partybusofferte ontvangen? Zo vat je die samen voor je groep",
+    "slug": "partybusofferte-delen-met-de-groep",
+    "url": "https://www.partybusnederland.nl/kennisbank/partybusofferte-delen-met-de-groep/",
+    "photoSource": "/images/partners/prestige-coach-service/prestige-coach-service-hero.webp",
+    "photoGenerated": false,
+    "photoApproval": "Goedgekeurde bestaande Prestige-partnerfoto; algemene illustratie, geen toegewezen bus.",
+    "sources": [
+      "src/data/kennisbank/articles/datumOpties.ts",
+      "src/data/kennisbank/articles/groepsgrootteWijzigen.ts",
+      "src/data/kennisbank/articles/partybusHurenCompleteGids.ts",
+      "https://www.partybusnederland.nl/gratis-partybus-offertes-aanvragen/"
+    ],
+    "overlapReview": "Datumopties, groepswijzigingen en de algemene ritgids vergeleken. Dit gaat over één ontvangen voorstel vertalen naar een besluit voor de groep, met prijsgrondslag, reactiedatum en aparte bevestiging. Geen voorwaarden of vaste prijs aangenomen.",
+    "priorPublicationCheck": {
+      "main": "cf5315fcf20b336dd310095db637d364a923f624",
+      "checkedAt": "2026-12-29T04:04:35.962181+04:00",
+      "previousProduction": "25 december publiek gecontroleerd; geen open PR of actieve pushworkflow voor main. Vorige centrale run afgerond."
+    }
   }
 ]
