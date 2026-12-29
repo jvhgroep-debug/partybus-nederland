@@ -1141,8 +1141,8 @@
       "scheduledAt": "2026-12-28T04:00:00+04:00",
       "timezone": "Asia/Dubai",
       "type": "Algemeen",
-      "status": "source-written",
-      "published": false,
+      "status": "public-verified",
+      "published": true,
       "previousType": "Prestige Coach Service / Noord-Brabant",
       "scheduleActive": true,
       "typeBeforeQualityReview": "Prestige Coach Service / Noord-Brabant",
@@ -1169,7 +1169,13 @@
         "main": "cf5315fcf20b336dd310095db637d364a923f624",
         "checkedAt": "2026-12-29T04:04:35.962181+04:00",
         "previousProduction": "25 december publiek gecontroleerd; geen open PR of actieve pushworkflow voor main. Vorige centrale run afgerond."
-      }
+      },
+      "contentCommit": "95842448012b15d4204c93f83254f1f03ddef24e",
+      "productionCommit": "bc9816f275ea6e72195eddc612cef8d177b81e54",
+      "pullRequest": 72,
+      "publicVerifiedAt": "2026-12-29T04:09:13+04:00",
+      "deploymentStatus": "Cloudflare Pages public article verified; deployment ID unavailable in connector.",
+      "verification": "Real domain article, H1/canonical/date, exact photo, contact route, homepage, knowledge base and XML sitemap checked. Build and mocked form tests passed. No real request."
     },
     {
       "slotId": "www.partybusnederland.nl|2026-12-29|1",
