@@ -846,3 +846,18 @@ Alleen bronregistratie.
 Je evenement is afgelopen: hoe laat laat je de partybus komen?
 https://www.partybusnederland.nl/kennisbank/partybus-na-evenement-ophaaltijd-uitlopen-brabant/
 Bron geschreven 2026-12-30T04:06:31.322340+04:00; wacht op productiecontrole. Prestige Coach Service, bestaande partnerfoto en aanvraagroutes.
+
+Public-verified op 2026-12-30T04:09:59+04:00.
+
+{
+  "status": "public-verified",
+  "published": true,
+  "contentCommit": "990363ff0aef5ccd25d0d2a9ec4b989c91333607",
+  "productionCommit": "9975da8f5361b6df4b6d29b8752f8ab1ee93e69f",
+  "pullRequest": 73,
+  "publicVerifiedAt": "2026-12-30T04:09:59+04:00",
+  "deploymentStatus": "Cloudflare Pages public production verified; provider deployment ID unavailable through connector.",
+  "verification": "Actual article, one H1, metadata, self canonical, Article date, exact partner image, existing Prestige quote/WhatsApp with source, knowledge base, Noord-Brabant context and XML sitemap verified. Build 618 pages and mocked requests passed. No live requests sent."
+}
+
+Laatste reguliere Partybus-slot. Alleen bronregistratie.
