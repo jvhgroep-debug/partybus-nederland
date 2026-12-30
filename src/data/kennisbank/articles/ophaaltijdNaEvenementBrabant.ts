@@ -10,8 +10,8 @@ export const publication = {
   "language": "nl-NL",
   "topic": "Van programma-einde naar de ophaaltijd van de partybus",
   "searchIntent": "Hoe kies ik een realistische ophaaltijd voor mijn groep na een evenement in Noord-Brabant?",
-  "status": "source-written",
-  "published": false,
+  "status": "public-verified",
+  "published": true,
   "title": "Je evenement is afgelopen: hoe laat laat je de partybus komen?",
   "slug": "partybus-na-evenement-ophaaltijd-uitlopen-brabant",
   "url": "https://www.partybusnederland.nl/kennisbank/partybus-na-evenement-ophaaltijd-uitlopen-brabant/",
@@ -32,7 +32,13 @@ export const publication = {
     "main": "b1e8bfb8796b7ca7b9f8211ee2795037b2777382",
     "previousProduction": "28 december public-verified. Geen open PR. Vorige centrale uitvoering afgerond.",
     "checkedAt": "2026-12-30T04:06:31.322340+04:00"
-  }
+  },
+  "contentCommit": "990363ff0aef5ccd25d0d2a9ec4b989c91333607",
+  "productionCommit": "9975da8f5361b6df4b6d29b8752f8ab1ee93e69f",
+  "pullRequest": 73,
+  "publicVerifiedAt": "2026-12-30T04:09:59+04:00",
+  "deploymentStatus": "Cloudflare Pages public production verified; provider deployment ID unavailable through connector.",
+  "verification": "Actual article, one H1, metadata, self canonical, Article date, exact partner image, existing Prestige quote/WhatsApp with source, knowledge base, Noord-Brabant context and XML sitemap verified. Build 618 pages and mocked requests passed. No live requests sent."
 };
 const content = {
   "slug": "partybus-na-evenement-ophaaltijd-uitlopen-brabant",
