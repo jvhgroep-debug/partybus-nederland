@@ -1244,5 +1244,39 @@
     "publicVerifiedAt": "2026-12-29T04:09:13+04:00",
     "deploymentStatus": "Cloudflare Pages public article verified; deployment ID unavailable in connector.",
     "verification": "Real domain article, H1/canonical/date, exact photo, contact route, homepage, knowledge base and XML sitemap checked. Build and mocked form tests passed. No real request."
+  },
+  {
+    "website": "www.partybusnederland.nl",
+    "slotId": "www.partybusnederland.nl|2026-12-30|1",
+    "originalScheduledAt": "2026-12-30T04:00:00+04:00",
+    "publishAt": "2026-12-30T04:00:00+04:00",
+    "datePublished": "2026-12-30T04:06:31.322340+04:00",
+    "type": "Prestige Coach Service / Noord-Brabant",
+    "language": "nl-NL",
+    "topic": "Van programma-einde naar de ophaaltijd van de partybus",
+    "searchIntent": "Hoe kies ik een realistische ophaaltijd voor mijn groep na een evenement in Noord-Brabant?",
+    "status": "source-written",
+    "published": false,
+    "title": "Je evenement is afgelopen: hoe laat laat je de partybus komen?",
+    "slug": "partybus-na-evenement-ophaaltijd-uitlopen-brabant",
+    "url": "https://www.partybusnederland.nl/kennisbank/partybus-na-evenement-ophaaltijd-uitlopen-brabant/",
+    "photoSource": "/images/partners/prestige-coach-service/prestige-coach-service-hero.webp",
+    "photoGenerated": false,
+    "photoApproval": "Goedgekeurde bestaande eigen Prestige-partnerfoto. Geen toezegging over het voertuig bij een boeking.",
+    "sources": [
+      "https://www.partybusnederland.nl/provincies/noord-brabant/",
+      "https://www.partybusnederland.nl/kennisbank/",
+      "src/data/partners/prestigeCoachService.ts",
+      "src/data/kennisbank/articles/wachtenZeeland.ts",
+      "src/data/kennisbank/articles/aanwezigheid.ts",
+      "src/data/kennisbank/articles/treinAansluitingBrabant.ts"
+    ],
+    "sourcesCheckedAt": "2026-12-30T04:06:31.322340+04:00",
+    "overlapReview": "Wachtgids gaat over waar en wanneer de bus wacht; ontbrekende-deelnemergids over de afwezigheid bij vertrek; laatste-treingids rekent vanaf een treinverbinding. Deze gids rekent vooruit vanaf het einde van het programma, telt uitstroom, garderobe en looproute mee, en geeft een apart draaiboek voor verwachte uitloop vóór vertrek.",
+    "priorPublicationCheck": {
+      "main": "b1e8bfb8796b7ca7b9f8211ee2795037b2777382",
+      "previousProduction": "28 december public-verified. Geen open PR. Vorige centrale uitvoering afgerond.",
+      "checkedAt": "2026-12-30T04:06:31.322340+04:00"
+    }
   }
 ]

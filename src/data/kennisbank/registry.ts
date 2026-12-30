@@ -1,3 +1,4 @@
+import { ophaaltijdNaEvenementBrabant } from './articles/ophaaltijdNaEvenementBrabant';
 import { offerteDelenGroep } from './articles/offerteDelenGroep';
 import { tweeProgrammadagenZeeland } from './articles/tweeProgrammadagenZeeland';
 import { amsterdamGroepsfoto } from './articles/amsterdamGroepsfoto';
@@ -43,6 +44,7 @@ import { samenwerkingTourgoZuidHolland } from './articles/samenwerkingTourgoZuid
 
 /** Registry for Star Local pSEO Suite — kennisbank master articles. */
 export const kennisbankArticles: readonly KennisbankArticle[] = [
+  ophaaltijdNaEvenementBrabant,
   offerteDelenGroep,
   tweeProgrammadagenZeeland,
   amsterdamGroepsfoto,

@@ -839,3 +839,10 @@ Public-verified op 2026-12-29T04:09:13+04:00.
 }
 
 Alleen bronregistratie.
+
+
+## 30 december — ophaaltijd na een evenement
+
+Je evenement is afgelopen: hoe laat laat je de partybus komen?
+https://www.partybusnederland.nl/kennisbank/partybus-na-evenement-ophaaltijd-uitlopen-brabant/
+Bron geschreven 2026-12-30T04:06:31.322340+04:00; wacht op productiecontrole. Prestige Coach Service, bestaande partnerfoto en aanvraagroutes.
