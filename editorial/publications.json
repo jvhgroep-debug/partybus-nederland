@@ -1284,5 +1284,26 @@
     "publicVerifiedAt": "2026-12-30T04:09:59+04:00",
     "deploymentStatus": "Cloudflare Pages public production verified; provider deployment ID unavailable through connector.",
     "verification": "Actual article, one H1, metadata, self canonical, Article date, exact partner image, existing Prestige quote/WhatsApp with source, knowledge base, Noord-Brabant context and XML sitemap verified. Build 618 pages and mocked requests passed. No live requests sent."
+  },
+  {
+    "website": "www.partybusnederland.nl",
+    "slotId": "www.partybusnederland.nl|2027-01-01|1",
+    "originalScheduledAt": "2027-01-01T03:00:00+04:00",
+    "publishAt": "2027-01-01T03:00:00+04:00",
+    "datePublished": "2027-01-01T13:35:26+04:00",
+    "type": "Tourgo Partybussen / Zuid-Holland",
+    "language": "nl-NL",
+    "status": "deployment-pending",
+    "published": false,
+    "title": "Partybus met een optionele tussenstop: zo vergelijk je twee ritvoorstellen",
+    "slug": "partybus-offerte-geplande-tussenstop-vergelijken",
+    "url": "https://www.partybusnederland.nl/kennisbank/partybus-offerte-geplande-tussenstop-vergelijken/",
+    "photoSource": "/images/partners/tourgo-partybussen/tourgo-partybussen-karaoke.webp",
+    "photoApproval": "Bestaande toegestane Tourgo-partnerfoto uit de bron.",
+    "sources": [
+      "src/data/partners/tourgoPartybussen.ts",
+      "src/data/kennisbank/articles/datumOpties.ts"
+    ],
+    "overlapReview": "Bestaande gidsen leggen verschillende datums, meerdere opstapadressen of een maaltijdstop uit. Hier vergelijkt de lezer voor dezelfde rit één optionele tussenstop."
   }
 ]
