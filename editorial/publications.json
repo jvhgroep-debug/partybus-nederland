@@ -1293,8 +1293,8 @@
     "datePublished": "2027-01-01T13:35:26+04:00",
     "type": "Tourgo Partybussen / Zuid-Holland",
     "language": "nl-NL",
-    "status": "deployment-pending",
-    "published": false,
+    "status": "public-verified",
+    "published": true,
     "title": "Partybus met een optionele tussenstop: zo vergelijk je twee ritvoorstellen",
     "slug": "partybus-offerte-geplande-tussenstop-vergelijken",
     "url": "https://www.partybusnederland.nl/kennisbank/partybus-offerte-geplande-tussenstop-vergelijken/",
@@ -1304,6 +1304,12 @@
       "src/data/partners/tourgoPartybussen.ts",
       "src/data/kennisbank/articles/datumOpties.ts"
     ],
-    "overlapReview": "Bestaande gidsen leggen verschillende datums, meerdere opstapadressen of een maaltijdstop uit. Hier vergelijkt de lezer voor dezelfde rit één optionele tussenstop."
+    "overlapReview": "Bestaande gidsen leggen verschillende datums, meerdere opstapadressen of een maaltijdstop uit. Hier vergelijkt de lezer voor dezelfde rit één optionele tussenstop.",
+    "contentCommit": "884037dedbb604db3c8dbfe3f6c00a3bce255310",
+    "productionCommit": "f41695ded2707f2bd326808cbc3a680fb14dd9be",
+    "pullRequest": 74,
+    "publicVerifiedAt": "2027-01-01T09:40:58.465Z",
+    "deploymentStatus": "Cloudflare Pages verified on canonical production domain; deployment ID unavailable.",
+    "verification": "Article, image, index and production XML sitemap returned HTTP 200 and article identity checked."
   }
 ]

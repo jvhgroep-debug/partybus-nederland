@@ -7,11 +7,17 @@
       "slotId": "www.partybusnederland.nl|2027-01-01|1",
       "scheduledAt": "2027-01-01T03:00:00+04:00",
       "originalScheduledDate": "2027-01-01",
-      "status": "deployment-pending",
-      "published": false,
+      "status": "public-verified",
+      "published": true,
       "type": "Tourgo Partybussen / Zuid-Holland",
       "title": "Partybus met een optionele tussenstop: zo vergelijk je twee ritvoorstellen",
-      "url": "https://www.partybusnederland.nl/kennisbank/partybus-offerte-geplande-tussenstop-vergelijken/"
+      "url": "https://www.partybusnederland.nl/kennisbank/partybus-offerte-geplande-tussenstop-vergelijken/",
+      "contentCommit": "884037dedbb604db3c8dbfe3f6c00a3bce255310",
+      "productionCommit": "f41695ded2707f2bd326808cbc3a680fb14dd9be",
+      "pullRequest": 74,
+      "publicVerifiedAt": "2027-01-01T09:40:58.466Z",
+      "deploymentStatus": "Cloudflare Pages verified on canonical production domain; deployment ID unavailable.",
+      "verification": "Article, image, index and production XML sitemap returned HTTP 200 and article identity checked."
     }
   ]
 }
