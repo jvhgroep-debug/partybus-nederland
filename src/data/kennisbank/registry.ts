@@ -1,3 +1,4 @@
+import { tourgoTussenstop } from './articles/tourgoTussenstop';
 import { ophaaltijdNaEvenementBrabant } from './articles/ophaaltijdNaEvenementBrabant';
 import { offerteDelenGroep } from './articles/offerteDelenGroep';
 import { tweeProgrammadagenZeeland } from './articles/tweeProgrammadagenZeeland';
@@ -44,6 +45,7 @@ import { samenwerkingTourgoZuidHolland } from './articles/samenwerkingTourgoZuid
 
 /** Registry for Star Local pSEO Suite — kennisbank master articles. */
 export const kennisbankArticles: readonly KennisbankArticle[] = [
+  tourgoTussenstop,
   ophaaltijdNaEvenementBrabant,
   offerteDelenGroep,
   tweeProgrammadagenZeeland,

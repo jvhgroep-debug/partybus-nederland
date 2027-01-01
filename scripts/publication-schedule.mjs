@@ -2,7 +2,9 @@ export const terminal = new Set(['cancelled-by-schedule-change', 'skipped-qualit
 export function isActiveSlot(slot) {
   const at = slot.scheduledAt;
   if (slot.scheduleActive === false || terminal.has(slot.status)) return false;
-  if (at.slice(0,10) > '2026-12-30') return false;
+  const day = at.slice(0,10);
+  if (day > '2026-12-30' && (day < '2027-01-01' || day > '2027-03-01')) return false;
+  if (day >= '2027-01-01' && at.slice(11) !== '03:00:00+04:00') return false;
   return at.slice(0,10) < '2026-11-08' || [1,3,5].includes(new Date(at.slice(0,10)+'T12:00:00Z').getUTCDay());
 }
 export function getDueSlots(slots, now = new Date()) {
